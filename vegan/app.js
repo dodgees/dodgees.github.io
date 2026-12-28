@@ -164,6 +164,23 @@ function renderSources() {
   els.sourceLine.innerHTML = `Started from ${sources}, then checked against current menus.`;
 }
 
+function noteHtml(spot) {
+  const short = excerpt(spot.detail);
+  const noteId = `note-${escapeHtml(spot.id)}`;
+  const note = `<p class="note" id="${noteId}">${escapeHtml(short)}</p>`;
+  if (short === spot.detail) return note;
+  return `${note}<button type="button" class="note-toggle" aria-expanded="false" aria-controls="${noteId}">Full note</button>`;
+}
+
+function setNoteExpanded(card, expanded) {
+  const toggle = card.querySelector(".note-toggle");
+  if (!toggle) return;
+  const spot = state.data.spots.find((item) => item.id === card.dataset.id);
+  card.querySelector(".note").textContent = expanded ? spot.detail : excerpt(spot.detail);
+  toggle.setAttribute("aria-expanded", String(expanded));
+  toggle.textContent = expanded ? "Show less" : "Full note";
+}
+
 function cardHtml(spot) {
   return `
     <article class="card${state.activeId === spot.id ? " is-active" : ""}" id="spot-${escapeHtml(spot.id)}" data-id="${escapeHtml(spot.id)}">
@@ -173,11 +190,7 @@ function cardHtml(spot) {
       </div>
       <p class="meta">${escapeHtml(spot.category)} · ${escapeHtml(spot.locationSummary)}</p>
       ${spot.topPick ? `<p class="pick-note">${escapeHtml(spot.topPick)}</p>` : ""}
-      <p class="excerpt">${escapeHtml(excerpt(spot.detail))}</p>
-      <details>
-        <summary>Full note</summary>
-        <p>${escapeHtml(spot.detail)}</p>
-      </details>
+      ${noteHtml(spot)}
       <div class="card-actions">
         <a href="${escapeHtml(spot.url)}" rel="noopener noreferrer">Website</a>
         ${directionsLinks(spot)}
@@ -265,8 +278,7 @@ function focusSpot(id, panMap) {
   const card = document.getElementById(`spot-${id}`);
   if (card) {
     card.scrollIntoView({ behavior: "smooth", block: "nearest" });
-    const details = card.querySelector("details");
-    if (details) details.open = true;
+    setNoteExpanded(card, true);
   }
   if (panMap) {
     const markers = markersBySpot.get(id) || [];
@@ -318,7 +330,13 @@ async function init() {
       focusSpot(focus.dataset.focus, true);
       return;
     }
-    if (card && !event.target.closest("a, summary, details")) {
+    const toggle = event.target.closest(".note-toggle");
+    if (toggle) {
+      setNoteExpanded(card, toggle.getAttribute("aria-expanded") !== "true");
+      return;
+    }
+    const readingExpandedNote = event.target.closest(".note") && card.querySelector('.note-toggle[aria-expanded="true"]');
+    if (card && !event.target.closest("a") && !readingExpandedNote) {
       focusSpot(card.dataset.id, true);
     }
   });
