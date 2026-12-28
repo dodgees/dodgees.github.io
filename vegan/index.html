@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find vegan, plant-based, and vegan-friendly restaurants around Omaha. Filter by diet, meal, and neighborhood.">
+  <meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1a1712" media="(prefers-color-scheme: dark)">
+  <title>Vegan spots around Omaha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Newsreader:opsz,wght@6..72,500;6..72,650&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#results">Skip to spots</a>
+
+  <header class="mast">
+    <div class="mast-inner">
+      <a class="home-link" href="/">Erik Dodge</a>
+      <p class="kicker">Omaha, Nebraska</p>
+      <h1>Vegan spots around Omaha</h1>
+      <p class="lede">A working list of places with real vegan meals, from all-vegan kitchens to menus that mark the dishes. Confirm with the restaurant before you go. Menus change.</p>
+      <p class="verified" id="verified">Loading the latest list…</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="legend" aria-labelledby="legend-heading">
+      <h2 id="legend-heading">How to read the labels</h2>
+      <ul class="legend-list">
+        <li>
+          <span class="badge vegan">100% vegan</span>
+          <span>The whole menu is vegan. Rare in Omaha, so these are called out first.</span>
+        </li>
+        <li>
+          <span class="badge plant">Plant-based</span>
+          <span>A plant-based kitchen with a small non-vegan exception they can leave off.</span>
+        </li>
+        <li>
+          <span class="badge friendly">Vegan-friendly</span>
+          <span>A mixed menu with confirmed vegan dishes. Ask when the menu is unclear.</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="controls" aria-label="Find a spot">
+      <label class="search">
+        <span>Search</span>
+        <input id="search" type="search" placeholder="Name, dish, neighborhood…" autocomplete="off">
+      </label>
+
+      <div class="filter-group" data-filter="diet">
+        <p class="filter-label" id="diet-label">Diet</p>
+        <div class="chips" role="group" aria-labelledby="diet-label" id="diet-chips"></div>
+      </div>
+      <div class="filter-group" data-filter="category">
+        <p class="filter-label" id="category-label">Meal</p>
+        <div class="chips" role="group" aria-labelledby="category-label" id="category-chips"></div>
+      </div>
+      <div class="filter-group" data-filter="area">
+        <p class="filter-label" id="area-label">Area</p>
+        <div class="chips" role="group" aria-labelledby="area-label" id="area-chips"></div>
+      </div>
+    </section>
+
+    <section class="picks" id="picks" hidden aria-labelledby="picks-heading">
+      <div class="section-head">
+        <h2 id="picks-heading">Start here</h2>
+        <p>A few reliable first stops if you want a short list.</p>
+      </div>
+      <div class="pick-row" id="pick-row"></div>
+    </section>
+
+    <section class="finder" aria-labelledby="results-heading">
+      <div class="results-toolbar">
+        <h2 id="results-heading">Spots</h2>
+        <p id="result-count" class="result-count" aria-live="polite"></p>
+        <button type="button" class="map-toggle" id="map-toggle" aria-controls="map-panel" aria-expanded="false">Show map</button>
+      </div>
+
+      <div class="finder-grid">
+        <div id="results" class="results"></div>
+        <aside class="map-panel" id="map-panel">
+          <div id="map" role="application" aria-label="Map of matching vegan spots"></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="closed" aria-labelledby="closed-heading">
+      <h2 id="closed-heading">Closed places people still search for</h2>
+      <p>If you remember one of these, it is gone. The list above is the current set.</p>
+      <ul id="closed-list" class="closed-list"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p id="source-line"></p>
+    <p>Menus change, kitchens share equipment, and a vegan mark on one visit can disappear on the next. Use this as a starting map, then check the restaurant.</p>
+    <p><a href="/">Back to Erik Dodge</a></p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1452 @@
+{
+  "metadata": {
+    "title": "Vegan spots around Omaha",
+    "city": "Omaha, NE and nearby",
+    "verifiedAsOf": "2026-12-28",
+    "totalOpenSpots": 48,
+    "countsByDiet": {
+      "vegan": 2,
+      "plant": 1,
+      "friendly": 45
+    },
+    "dietLabels": {
+      "vegan": "100% vegan",
+      "plant": "Plant-based",
+      "friendly": "Vegan-friendly"
+    },
+    "categories": [
+      "Breakfast & lunch",
+      "Casual",
+      "Dinner",
+      "Coffee & sweets"
+    ],
+    "areas": [
+      "West Omaha",
+      "Benson",
+      "Midtown & Blackstone",
+      "Downtown & Old Market",
+      "Central & Dundee",
+      "South Omaha",
+      "Elkhorn"
+    ],
+    "sources": [
+      {
+        "name": "r/Omaha vegan threads",
+        "url": "https://www.reddit.com/r/Omaha/comments/1mkjzk6/vegan_recs_i_may_not_know_about/"
+      },
+      {
+        "name": "Omaha Guidebook vegan list",
+        "url": "https://www.omahaguidebook.com/topics/vegan-vegetarian-omaha-restaurants"
+      }
+    ]
+  },
+  "spots": [
+    {
+      "id": "veg-edible",
+      "name": "Veg.Edible",
+      "url": "https://eatvegedible.com/",
+      "diet": "vegan",
+      "dietLabel": "100% vegan",
+      "category": "Casual",
+      "area": "Benson",
+      "neighborhood": "Benson",
+      "address": "2740 N 61st St",
+      "style": "takeout eatery and bakery",
+      "locationSummary": "Benson · 2740 N 61st St · takeout eatery and bakery",
+      "detail": "Everything is vegan, gluten-free and nut-free, with soy-free options. Diner-style burgers, melts, tacos and loaded fries, plus a pastry case of cake slices, cookies and donuts. Closed Monday and Tuesday; open Wednesday to Saturday 11 AM to 7 PM and Sunday 11 AM to 3 PM. A local Reddit regular called it the one spot that is 100% vegan, with the others offering good vegan options.",
+      "topPick": "Best all-vegan meal",
+      "locations": [
+        {
+          "label": "Benson",
+          "address": "2740 N 61st St",
+          "city": "Omaha",
+          "lat": 41.284589,
+          "lng": -96.007332
+        }
+      ],
+      "lat": 41.284589,
+      "lng": -96.007332
+    },
+    {
+      "id": "rooted-table",
+      "name": "Rooted Table",
+      "url": "https://rootedtablecafe.com/",
+      "diet": "plant",
+      "dietLabel": "Plant-based",
+      "category": "Breakfast & lunch",
+      "area": "West Omaha",
+      "neighborhood": "Countryside Village",
+      "address": "8705 Shamrock Rd",
+      "style": "daytime café",
+      "locationSummary": "Countryside Village · 8705 Shamrock Rd · daytime café",
+      "detail": "Family-owned plant-based café with a dairy-free kitchen and cashew cheeses made in house. Honey and bee pollen are the only non-vegan ingredients, on a few dishes, and they can leave them off. Breakfast, grain bowls, smoothies and juices. Monday 10 AM to 4 PM, Tuesday to Friday 8 AM to 4 PM, Saturday 10 AM to 2 PM.",
+      "topPick": "Best breakfast or lunch",
+      "locations": [
+        {
+          "label": "Countryside Village",
+          "address": "8705 Shamrock Rd",
+          "city": "Omaha",
+          "lat": 41.250108,
+          "lng": -96.047269
+        }
+      ],
+      "lat": 41.250108,
+      "lng": -96.047269
+    },
+    {
+      "id": "kinaara",
+      "name": "Kinaara",
+      "url": "https://kinaaraomaha.com/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Dinner",
+      "area": "West Omaha",
+      "neighborhood": "Regency",
+      "address": "120 Regency Pkwy",
+      "style": "Indian, sit-down",
+      "locationSummary": "Regency · 120 Regency Pkwy · Indian, sit-down",
+      "detail": "The menu marks vegan dishes with a V and has a vegan and vegetarian entrées section: tofu tikka masala, channa masala, aloo gobi, tadka dal. A vegan tasting menu runs Wednesday and Thursday only. Reddit locals call out its clearly defined vegan options, and one wrote that it's delicious.",
+      "topPick": "Best sit-down dinner",
+      "locations": [
+        {
+          "label": "Regency",
+          "address": "120 Regency Pkwy",
+          "city": "Omaha",
+          "lat": 41.259053,
+          "lng": -96.070282
+        }
+      ],
+      "lat": 41.259053,
+      "lng": -96.070282
+    },
+    {
+      "id": "blue-sushi-sake-grill",
+      "name": "Blue Sushi Sake Grill",
+      "url": "https://bluesushisakegrill.com/main-menu",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Dinner",
+      "area": "Downtown & Old Market",
+      "neighborhood": "Old Market, plus Shops of Legacy and Grayhawk Pointe in west Omaha",
+      "address": "416 S 12th St",
+      "style": null,
+      "locationSummary": "Old Market, plus Shops of Legacy and Grayhawk Pointe in west Omaha",
+      "detail": "Vegan dishes are marked VG on the menu, with a long list of vegan rolls such as the Vegan South Pacific (BBQ eggplant eel) and Vegan Philadelphia, plus vegan nigiri and tofu lettuce wraps. A Reddit local listed it among their usual vegan spots.",
+      "topPick": "Best sushi night",
+      "locations": [
+        {
+          "label": "Old Market",
+          "address": "416 S 12th St",
+          "city": "Omaha",
+          "lat": 41.256266,
+          "lng": -95.931999
+        },
+        {
+          "label": "Shops of Legacy",
+          "address": "16939 Wright Plaza",
+          "city": "Omaha",
+          "lat": 41.232887,
+          "lng": -96.178884
+        },
+        {
+          "label": "Grayhawk Pointe",
+          "address": "14450 Eagle Run Dr Ste 210",
+          "city": "Omaha",
+          "lat": 41.287583,
+          "lng": -96.139577
+        }
+      ],
+      "lat": 41.256266,
+      "lng": -95.931999
+    },
+    {
+      "id": "amateur-coffee",
+      "name": "Amateur Coffee",
+      "url": "https://www.amateurcoffee.com/",
+      "diet": "vegan",
+      "dietLabel": "100% vegan",
+      "category": "Coffee & sweets",
+      "area": "Midtown & Blackstone",
+      "neighborhood": "Midtown",
+      "address": "3913 Cuming St",
+      "style": "tiny coffee parlor and roastery",
+      "locationSummary": "Midtown · 3913 Cuming St · tiny coffee parlor and roastery",
+      "detail": "Everything on the menu is 100% vegan, and they roast the coffee on site. Lattes in jars, donuts, cinnamon rolls and a gluten-free breakfast sandwich. Open daily 7 AM to 2 PM. Another Reddit regular on local vegans' usuals list.",
+      "topPick": "Best coffee and sweet treat",
+      "locations": [
+        {
+          "label": "Midtown",
+          "address": "3913 Cuming St",
+          "city": "Omaha",
+          "lat": 41.267811,
+          "lng": -95.972441
+        }
+      ],
+      "lat": 41.267811,
+      "lng": -95.972441
+    },
+    {
+      "id": "saddle-creek-breakfast-club",
+      "name": "Saddle Creek Breakfast Club",
+      "url": "https://www.restaurantji.com/ne/omaha/saddle-creek-breakfast-club-/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Breakfast & lunch",
+      "area": "West Omaha",
+      "neighborhood": "Countryside Village",
+      "address": "8734 Pacific St",
+      "style": "brunch",
+      "locationSummary": "Countryside Village · 8734 Pacific St · brunch",
+      "detail": "Has a vegan and vegetarian specials section: the Vegan Standard (tofu scramble, hash browns, vegan toast), tofu rancheros and vegan biscuits and gravy. Vegan banana bread French toast is a customer favorite. It moved west from North Saddle Creek Road. Often a wait, and a Reddit local lists it as a usual.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Countryside Village",
+          "address": "8734 Pacific St",
+          "city": "Omaha",
+          "lat": 41.249139,
+          "lng": -96.048271
+        }
+      ],
+      "lat": 41.249139,
+      "lng": -96.048271
+    },
+    {
+      "id": "williamsburg-pizza",
+      "name": "Williamsburg Pizza",
+      "url": "https://www.williamsburgpizza.com/menu",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Casual",
+      "area": "West Omaha",
+      "neighborhood": "Far west Omaha",
+      "address": "15526 Spaulding Plaza",
+      "style": "NY-style pizza",
+      "locationSummary": "Far west Omaha · 15526 Spaulding Plaza · NY-style pizza",
+      "detail": "The menu has a vegan pizza and a vegan pepperoni pizza, both with Violife vegan mozzarella. One Reddit commenter called the vegan pepperoni pizza really good, while noting it's far west.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Far west Omaha",
+          "address": "15526 Spaulding Plaza",
+          "city": "Omaha",
+          "lat": 41.293833,
+          "lng": -96.157327
+        }
+      ],
+      "lat": 41.293833,
+      "lng": -96.157327
+    },
+    {
+      "id": "meddys",
+      "name": "Meddys",
+      "url": "https://www.meddys.com/product-category/vegan-gluten-free/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Casual",
+      "area": "West Omaha",
+      "neighborhood": "West Omaha",
+      "address": "17255 Davenport St",
+      "style": "fast-casual Mediterranean",
+      "locationSummary": "West Omaha · 17255 Davenport St · fast-casual Mediterranean",
+      "detail": "Meddys keeps a vegan and gluten-free list that includes falafel shawarma, fancy falafels, heaped hummus, baba ghanoush and fattoush. A 2026 local roundup says vegan choices are clearly marked on the menu.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "West Omaha",
+          "address": "17255 Davenport St",
+          "city": "Omaha",
+          "lat": 41.26054,
+          "lng": -96.184509
+        }
+      ],
+      "lat": 41.26054,
+      "lng": -96.184509
+    },
+    {
+      "id": "khao-niao",
+      "name": "Khao Niao",
+      "url": "https://www.facebook.com/khao.niao.omaha/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Casual",
+      "area": "West Omaha",
+      "neighborhood": "West Omaha",
+      "address": "15505 Ruggles St",
+      "style": "Thai-Lao",
+      "locationSummary": "West Omaha · 15505 Ruggles St · Thai-Lao",
+      "detail": "Known for clearly labeled vegan dishes such as tofu pad thai, yellow curry and fresh spring rolls, and for a house-made vegan fish sauce. Hours differ between listings, so check before going.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "West Omaha",
+          "address": "15505 Ruggles St",
+          "city": "Omaha",
+          "lat": 41.295939,
+          "lng": -96.157599
+        }
+      ],
+      "lat": 41.295939,
+      "lng": -96.157599
+    },
+    {
+      "id": "benson-brewery",
+      "name": "Benson Brewery",
+      "url": "https://www.bensonbrewery.com/curbside-pickup-menu",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Casual",
+      "area": "Benson",
+      "neighborhood": "Benson",
+      "address": "6059 Maple St",
+      "style": "microbrewery and gastropub",
+      "locationSummary": "Benson · 6059 Maple St · microbrewery and gastropub",
+      "detail": "The menu marks vegan items with a (v): seitan vegan wings, a black bean burger and a vegan gyro. Wednesdays take $3 off all vegan items. Closed Mondays. A Reddit local lists it as a usual, though another commenter said to avoid its vegan food, so opinions differ.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Benson",
+          "address": "6059 Maple St",
+          "city": "Omaha",
+          "lat": 41.284791,
+          "lng": -96.006456
+        }
+      ],
+      "lat": 41.284791,
+      "lng": -96.006456
+    },
+    {
+      "id": "barchen-beer-garden",
+      "name": "Bärchen Beer Garden",
+      "url": "https://www.barchenbeer.com/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Casual",
+      "area": "Benson",
+      "neighborhood": "Benson",
+      "address": "6209 Maple St",
+      "style": "German beer hall and beer garden",
+      "locationSummary": "Benson · 6209 Maple St · German beer hall and beer garden",
+      "detail": "The menu lists a vegan burger and a vegan garlic aioli. A Reddit commenter named it their favorite veggie burger in town.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Benson",
+          "address": "6209 Maple St",
+          "city": "Omaha",
+          "lat": 41.284915,
+          "lng": -96.00856
+        }
+      ],
+      "lat": 41.284915,
+      "lng": -96.00856
+    },
+    {
+      "id": "ted-and-wally-s",
+      "name": "Ted & Wally's",
+      "url": "https://www.tedandwallys.com/about",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Coffee & sweets",
+      "area": "Benson",
+      "neighborhood": "Benson and the Old Market",
+      "address": "6023 Maple St",
+      "style": "ice cream",
+      "locationSummary": "Benson and the Old Market · ice cream",
+      "detail": "Vegan options are on the menu every day. The vegan base is made from scratch with coconut milk, with no dairy, eggs or animal products, and the sorbets are vegan too.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Benson",
+          "address": "6023 Maple St",
+          "city": "Omaha",
+          "lat": 41.284891,
+          "lng": -96.005377
+        },
+        {
+          "label": "Old Market",
+          "address": "1120 Jackson St",
+          "city": "Omaha",
+          "lat": 41.254675,
+          "lng": -95.931557
+        }
+      ],
+      "lat": 41.284891,
+      "lng": -96.005377
+    },
+    {
+      "id": "nite-owl",
+      "name": "Nite Owl",
+      "url": "https://niteowlomaha.com/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Dinner",
+      "area": "Midtown & Blackstone",
+      "neighborhood": "Blackstone",
+      "address": "3902 Farnam St",
+      "style": "cocktail bar, 21+",
+      "locationSummary": "Blackstone · 3902 Farnam St · cocktail bar, 21+",
+      "detail": "Vegan picks include cauliflower wings with house sauces, a vegan burger and tot-chos, in a dim room with old movies on the TV. Open to the public from 7 PM, Thursday through Sunday. No minors.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Blackstone",
+          "address": "3902 Farnam St",
+          "city": "Omaha",
+          "lat": 41.25799,
+          "lng": -95.972245
+        }
+      ],
+      "lat": 41.25799,
+      "lng": -95.972245
+    },
+    {
+      "id": "lalibela",
+      "name": "Lalibela",
+      "url": "https://www.lalibelaomaha.com/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Dinner",
+      "area": "Midtown & Blackstone",
+      "neighborhood": "Midtown",
+      "address": "4422 Cass St",
+      "style": "Ethiopian",
+      "locationSummary": "Midtown · 4422 Cass St · Ethiopian",
+      "detail": "Shared platters served on injera, eaten by hand. Order the vegetarian platter for lentil stews and greens. An older Reddit thread recommended Lalibela for Ethiopian food.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Midtown",
+          "address": "4422 Cass St",
+          "city": "Omaha",
+          "lat": 41.264162,
+          "lng": -95.980335
+        }
+      ],
+      "lat": 41.264162,
+      "lng": -95.980335
+    },
+    {
+      "id": "coneflower-creamery",
+      "name": "Coneflower Creamery",
+      "url": "https://coneflowercreamery.com/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Coffee & sweets",
+      "area": "Midtown & Blackstone",
+      "neighborhood": "Blackstone, Millwork Commons and Olde Towne Elkhorn",
+      "address": "3921 Farnam St",
+      "style": "ice cream",
+      "locationSummary": "Blackstone, Millwork Commons and Olde Towne Elkhorn · ice cream",
+      "detail": "Flavors rotate. At the Elkhorn shop in summer 2026, the case had vegan passion fruit sorbet, vegan chocolate and vegan mint lemonade sorbet. Closed Mondays. Reddit locals also pointed to Coneflower for vegan ice cream.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Blackstone",
+          "address": "3921 Farnam St",
+          "city": "Omaha",
+          "lat": 41.25763,
+          "lng": -95.972928
+        },
+        {
+          "label": "Millwork Commons",
+          "address": "1241 Millwork Ave",
+          "city": "Omaha",
+          "lat": 41.270645,
+          "lng": -95.931762
+        },
+        {
+          "label": "Olde Towne Elkhorn",
+          "address": "2625 N Main St",
+          "city": "Elkhorn",
+          "lat": 41.282619,
+          "lng": -96.236931
+        }
+      ],
+      "lat": 41.25763,
+      "lng": -95.972928
+    },
+    {
+      "id": "block-16",
+      "name": "Block 16",
+      "url": "https://block16omaha.com/menu/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Casual",
+      "area": "Downtown & Old Market",
+      "neighborhood": "Downtown",
+      "address": "1611 Farnam St",
+      "style": "street-food sandwiches",
+      "locationSummary": "Downtown · 1611 Farnam St · street-food sandwiches",
+      "detail": "The pulled pork roll can be made vegan with plant-based chicken; ask for the full vegan version so cheese and mayo change too. Hours are short Monday to Wednesday, 11 AM to 2 PM, and run 11 AM to 8 PM Thursday to Saturday.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Downtown",
+          "address": "1611 Farnam St",
+          "city": "Omaha",
+          "lat": 41.257448,
+          "lng": -95.937694
+        }
+      ],
+      "lat": 41.257448,
+      "lng": -95.937694
+    },
+    {
+      "id": "wilson-and-washburn",
+      "name": "Wilson & Washburn",
+      "url": "http://www.wilsonandwashburn.com/menu",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Casual",
+      "area": "Downtown & Old Market",
+      "neighborhood": "Downtown",
+      "address": "1407 Harney St",
+      "style": "neighborhood bar",
+      "locationSummary": "Downtown · 1407 Harney St · neighborhood bar",
+      "detail": "The beet burger is a seasoned beet patty with house-smoked peanut butter, pickled jalapeño and a vegan bun. A Reddit local wrote that they love it.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Downtown",
+          "address": "1407 Harney St",
+          "city": "Omaha",
+          "lat": 41.256455,
+          "lng": -95.934765
+        }
+      ],
+      "lat": 41.256455,
+      "lng": -95.934765
+    },
+    {
+      "id": "clio",
+      "name": "Clio",
+      "url": "https://omahaplaces.com/clio/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Dinner",
+      "area": "Downtown & Old Market",
+      "neighborhood": "Old Market",
+      "address": "1202 Howard St",
+      "style": "Mediterranean, sit-down",
+      "locationSummary": "Old Market · 1202 Howard St · Mediterranean, sit-down",
+      "detail": "Vegan hummus, baba ganoush and muhammara with housemade sourdough pita, plus vegan salads and wood-roasted vegetables. A good pick for a stylish dinner or a glass of wine. Daily happy hour runs 2 to 6 PM.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Old Market",
+          "address": "1202 Howard St",
+          "city": "Omaha",
+          "lat": 41.255618,
+          "lng": -95.932105
+        }
+      ],
+      "lat": 41.255618,
+      "lng": -95.932105
+    },
+    {
+      "id": "kitchen-table",
+      "name": "Kitchen Table",
+      "url": "https://www.kitchentableomaha.com",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Breakfast & lunch",
+      "area": "Downtown & Old Market",
+      "neighborhood": "Downtown",
+      "address": "1415 Farnam St",
+      "style": "scratch-made café",
+      "locationSummary": "Downtown · 1415 Farnam St · scratch-made café",
+      "detail": "Breakfast and lunch with vegan choices such as the sofrito quinoa bowl, tofu grits bowl, grilled sweet potato jam sandwich and buffalo'd tofu sandwich.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Downtown",
+          "address": "1415 Farnam St",
+          "city": "Omaha",
+          "lat": 41.257509,
+          "lng": -95.934838
+        }
+      ],
+      "lat": 41.257509,
+      "lng": -95.934838
+    },
+    {
+      "id": "via-farina",
+      "name": "Via Farina",
+      "url": "https://goviafarina.com/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Dinner",
+      "area": "Downtown & Old Market",
+      "neighborhood": "Downtown and Regency Landing",
+      "address": "1108 S 10th St",
+      "style": "Italian pizza",
+      "locationSummary": "Downtown and Regency Landing · Italian pizza",
+      "detail": "The downtown ordering menu lists a vegan margherita with vegan mozzarella. Reddit locals named it, with Williamsburg and Toppers, for vegan pizza with vegan cheese.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Little Italy",
+          "address": "1108 S 10th St",
+          "city": "Omaha",
+          "lat": 41.248944,
+          "lng": -95.929425
+        },
+        {
+          "label": "Regency Landing",
+          "address": "10730 Pacific St",
+          "city": "Omaha",
+          "lat": 41.249293,
+          "lng": -96.081192
+        }
+      ],
+      "lat": 41.248944,
+      "lng": -95.929425
+    },
+    {
+      "id": "centi",
+      "name": "Centi",
+      "url": "https://www.centigelato.com/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Coffee & sweets",
+      "area": "Downtown & Old Market",
+      "neighborhood": "Old Market",
+      "address": "501 S 11th St",
+      "style": "gelato and crêpes",
+      "locationSummary": "Old Market · 501 S 11th St · gelato and crêpes",
+      "detail": "House-made fruit sorbets are dairy-free, and vegan gelato flavors rotate. Monday opens at 5 PM; other days from noon or 10 AM.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Old Market",
+          "address": "501 S 11th St",
+          "city": "Omaha",
+          "lat": 41.255334,
+          "lng": -95.930462
+        }
+      ],
+      "lat": 41.255334,
+      "lng": -95.930462
+    },
+    {
+      "id": "clean-slate-food-co-cafe",
+      "name": "Clean Slate Food Co. Cafe",
+      "url": "https://cleanslatefoodco.com/pages/cafe",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Breakfast & lunch",
+      "area": "Downtown & Old Market",
+      "neighborhood": "Millwork Commons",
+      "address": "1233 Millwork Ave",
+      "style": "café",
+      "locationSummary": "Millwork Commons · 1233 Millwork Ave · café",
+      "detail": "Breakfast and lunch with vegan-friendly dishes such as a vegan breakfast hash and yellow Thai curry with ginger edamame, plus grab-and-go meals. Closed Sundays.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Millwork Commons",
+          "address": "1233 Millwork Ave",
+          "city": "Omaha",
+          "lat": 41.270645,
+          "lng": -95.931762
+        }
+      ],
+      "lat": 41.270645,
+      "lng": -95.931762
+    },
+    {
+      "id": "masa-luna",
+      "name": "Masa Luna",
+      "url": "https://omahaplaces.com/masa-luna/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Dinner",
+      "area": "Downtown & Old Market",
+      "neighborhood": "Little Bohemia",
+      "address": "1258 S 13th St",
+      "style": "tamales and agave cocktails, 21+",
+      "locationSummary": "Little Bohemia · 1258 S 13th St · tamales and agave cocktails, 21+",
+      "detail": "Hand-rolled tamales, including vegan and vegetarian ones. From the team behind Nite Owl. Open Wednesday to Sunday from 4 PM.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Little Bohemia",
+          "address": "1258 S 13th St",
+          "city": "Omaha",
+          "lat": 41.246112,
+          "lng": -95.933667
+        }
+      ],
+      "lat": 41.246112,
+      "lng": -95.933667
+    },
+    {
+      "id": "brick-oven-pizzeria",
+      "name": "Brick Oven Pizzeria",
+      "url": "https://onboarding.arrowpos.com/brickovenpizza_omaha",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Casual",
+      "area": "Central & Dundee",
+      "neighborhood": "Central Omaha",
+      "address": "624 S 72nd St",
+      "style": "pizza, open late",
+      "locationSummary": "Central Omaha · 624 S 72nd St · pizza, open late",
+      "detail": "Three kinds of vegan cheese, vegan garlic bread, vegan pepperoni pizza and vegan desserts, including vegan garlic ropes and vegan Italian cheese fries. A Reddit commenter said it has a ton of vegan toppings and desserts, and an older thread called it the pizza pick, with better luck on smaller pies. Older guides list it as Brick Oven Pizzeria / Night Flight Pizza.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Central Omaha",
+          "address": "624 S 72nd St",
+          "city": "Omaha",
+          "lat": 41.255123,
+          "lng": -96.02402
+        }
+      ],
+      "lat": 41.255123,
+      "lng": -96.02402
+    },
+    {
+      "id": "jinya-ramen-bar",
+      "name": "JINYA Ramen Bar",
+      "url": "https://www.jinyaramenbar.com/locations/omaha/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Casual",
+      "area": "Central & Dundee",
+      "neighborhood": "Central Omaha",
+      "address": "7010 Dodge St",
+      "style": "ramen",
+      "locationSummary": "Central Omaha · 7010 Dodge St · ramen",
+      "detail": "The menu lists a Spicy Creamy V Ramen and a Flying V Harvest with vegetable miso broth, plus an Impossible rice bowl with vegan curry ranch. HappyCow notes vegan items are listed on the front of the menu.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Central Omaha",
+          "address": "7010 Dodge St",
+          "city": "Omaha",
+          "lat": 41.260168,
+          "lng": -96.020911
+        }
+      ],
+      "lat": 41.260168,
+      "lng": -96.020911
+    },
+    {
+      "id": "blue-and-fly-asian-kitchen",
+      "name": "Blue & Fly Asian Kitchen",
+      "url": "https://www.blueflyasiankitchen.com/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Casual",
+      "area": "Central & Dundee",
+      "neighborhood": "Central Omaha",
+      "address": "721 S 72nd St",
+      "style": "Chinese",
+      "locationSummary": "Central Omaha · 721 S 72nd St · Chinese",
+      "detail": "Traditional Chinese vegan dishes such as eggplant with garlic sauce and mapo tofu, plus candied sweet potato for dessert. Closed Sundays.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Central Omaha",
+          "address": "721 S 72nd St",
+          "city": "Omaha",
+          "lat": 41.253328,
+          "lng": -96.02313
+        }
+      ],
+      "lat": 41.253328,
+      "lng": -96.02313
+    },
+    {
+      "id": "amsterdam-falafel-and-kabob",
+      "name": "Amsterdam Falafel & Kabob",
+      "url": "https://www.afkdundee.com/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Casual",
+      "area": "Central & Dundee",
+      "neighborhood": "Dundee",
+      "address": "620 N 50th St",
+      "style": "quick Mediterranean",
+      "locationSummary": "Dundee · 620 N 50th St · quick Mediterranean",
+      "detail": "Build a falafel sandwich, plate or salad, with signature vegan sauces. A small menu in a cozy hole in the wall.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Dundee",
+          "address": "620 N 50th St",
+          "city": "Omaha",
+          "lat": 41.264392,
+          "lng": -95.990389
+        }
+      ],
+      "lat": 41.264392,
+      "lng": -95.990389
+    },
+    {
+      "id": "el-basha-mediterranean-grill",
+      "name": "El Basha Mediterranean Grill",
+      "url": "http://www.elbashagrill.com/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Casual",
+      "area": "Central & Dundee",
+      "neighborhood": "Central Omaha",
+      "address": "7503 Pacific St",
+      "style": "Lebanese",
+      "locationSummary": "Central Omaha · 7503 Pacific St · Lebanese",
+      "detail": "Lots of meat- and dairy-free plates, including falafel wraps and fattoush. Closed Sundays.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Central Omaha",
+          "address": "7503 Pacific St",
+          "city": "Omaha",
+          "lat": 41.248334,
+          "lng": -96.029118
+        }
+      ],
+      "lat": 41.248334,
+      "lng": -96.029118
+    },
+    {
+      "id": "crystal-jade",
+      "name": "Crystal Jade",
+      "url": "https://www.crystaljadeomaha.com/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Casual",
+      "area": "West Omaha",
+      "neighborhood": "Clocktower Village",
+      "address": "843 N 98th St",
+      "style": "Chinese",
+      "locationSummary": "Clocktower Village · 843 N 98th St · Chinese",
+      "detail": "A Reddit commenter said it has some vegan options and really good mock duck. Closed Tuesdays. Relocated in late 2026 from Cedar Street to Clocktower Village.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Clocktower Village",
+          "address": "843 N 98th St",
+          "city": "Omaha",
+          "lat": 41.267861,
+          "lng": -96.065005
+        }
+      ],
+      "lat": 41.267861,
+      "lng": -96.065005
+    },
+    {
+      "id": "betty-rae-s-ice-cream",
+      "name": "Betty Rae's Ice Cream",
+      "url": "https://bettyraes.com/flavors-2/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Coffee & sweets",
+      "area": "Midtown & Blackstone",
+      "neighborhood": "Midtown Crossing, Aksarben and Millard",
+      "address": "3220 Farnam St",
+      "style": "ice cream",
+      "locationSummary": "Midtown Crossing, Aksarben, Millard, and Pepperwood · ice cream",
+      "detail": "Keeps a dairy-free section, including vegan vanilla and non-dairy chocolate. In November 2026 the Midtown Crossing board listed non-dairy chocolate and vegan vanilla.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Midtown Crossing",
+          "address": "3220 Farnam St",
+          "city": "Omaha",
+          "lat": 41.258007,
+          "lng": -95.961049
+        },
+        {
+          "label": "Aksarben",
+          "address": "6307 Center St",
+          "city": "Omaha",
+          "lat": 41.23797,
+          "lng": -96.010023
+        },
+        {
+          "label": "Millard",
+          "address": "17676 Welch Plaza",
+          "city": "Omaha",
+          "lat": 41.207071,
+          "lng": -96.192856
+        },
+        {
+          "label": "Pepperwood",
+          "address": "595 N 155th Pl",
+          "city": "Omaha",
+          "lat": 41.265277,
+          "lng": -96.156778
+        }
+      ],
+      "lat": 41.258007,
+      "lng": -95.961049
+    },
+    {
+      "id": "corner-kitchen",
+      "name": "Corner Kitchen",
+      "url": "https://corner-kitchen-south-omaha.cloveronline.com/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Casual",
+      "area": "South Omaha",
+      "neighborhood": "South central Omaha",
+      "address": "4218 S 50th St",
+      "style": "street tacos",
+      "locationSummary": "South central Omaha · 4218 S 50th St · street tacos",
+      "detail": "The Brussels sprout taco has roasted sprouts, crispy mushroom and avocado mustard sauce, and the menu lists a vegan horchata.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "South central Omaha",
+          "address": "4218 S 50th St",
+          "city": "Omaha",
+          "lat": 41.216941,
+          "lng": -95.990577
+        }
+      ],
+      "lat": 41.216941,
+      "lng": -95.990577
+    },
+    {
+      "id": "stella-s-ice-cream",
+      "name": "Stella's Ice Cream",
+      "url": "https://www.stellasicecream.com/location/elkhorn-ne/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Coffee & sweets",
+      "area": "Elkhorn",
+      "neighborhood": "Elkhorn",
+      "address": "4002 N 203rd St",
+      "style": "ice cream",
+      "locationSummary": "Elkhorn · 4002 N 203rd St · ice cream",
+      "detail": "Its menu has a dairy-free section with plant-based scoops such as chocolate Oreo and mint chip. A September 2026 ice cream guide counted eight dairy-free flavors here, the widest selection in the metro.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Elkhorn",
+          "address": "4002 N 203rd St",
+          "city": "Elkhorn",
+          "lat": 41.27556,
+          "lng": -96.233227
+        }
+      ],
+      "lat": 41.27556,
+      "lng": -96.233227
+    },
+    {
+      "id": "flower-child",
+      "name": "Flower Child",
+      "url": "https://omahaplaces.com/flower-child/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Casual",
+      "area": "West Omaha",
+      "neighborhood": "Regency",
+      "address": "112 Regency Pkwy",
+      "style": "fast-casual bowls and salads",
+      "locationSummary": "Regency · 112 Regency Pkwy · fast-casual bowls and salads",
+      "detail": "Opened June 30, 2026. Flower Child publishes a dietary chart that tags items vegan, and the vegan list includes the Mother Earth Bowl, Glow Bowl, Forbidden Rice Bowl, black bean falafel wrap, avocado and classic hummus, and a vegan dark chocolate pudding. Ask for the lemon-avocado dressing to keep a salad vegan, and swap in tofu for meat. The falafel wrap comes with tzatziki, so ask for it without.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Regency",
+          "address": "112 Regency Pkwy",
+          "city": "Omaha",
+          "lat": 41.258279,
+          "lng": -96.073439
+        }
+      ],
+      "lat": 41.258279,
+      "lng": -96.073439
+    },
+    {
+      "id": "dante",
+      "name": "Dante",
+      "url": "https://www.danteomaha.com/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Dinner",
+      "area": "West Omaha",
+      "neighborhood": "West Omaha",
+      "address": "16901 Wright Plaza",
+      "style": "wood-fired Italian, sit-down",
+      "locationSummary": "West Omaha · 16901 Wright Plaza · wood-fired Italian, sit-down",
+      "detail": "The menu lists a Marinara pizza marked vegan: tomato sauce, basil, garlic, oregano and olive oil, with no cheese. Dante says many of its vegetarian dishes can be modified to be vegan, so ask about pasta.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "West Omaha",
+          "address": "16901 Wright Plaza",
+          "city": "Omaha",
+          "lat": 41.232521,
+          "lng": -96.17825
+        }
+      ],
+      "lat": 41.232521,
+      "lng": -96.17825
+    },
+    {
+      "id": "toppers-pizza",
+      "name": "Toppers Pizza",
+      "url": "https://www.toppers.com/vegan-friendly-choices/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Casual",
+      "area": "Central & Dundee",
+      "neighborhood": "Central Omaha",
+      "address": "7010 Dodge St",
+      "style": "pizza",
+      "locationSummary": "Central Omaha · 7010 Dodge St · pizza",
+      "detail": "Toppers has a plant-powered menu with vegan pizzas and Triple Veganstix, dairy-free Follow Your Heart mozzarella, Field Roast plant-based pepperoni, and dairy-free ranch. The Miracle Hills shop at 114th closed in 2026. A 2023 Reddit commenter said Toppers had messed up their vegan orders a couple of times, so confirm the order when you pick it up.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "72nd and Dodge",
+          "address": "7010 Dodge St",
+          "city": "Omaha",
+          "lat": 41.260168,
+          "lng": -96.020911
+        }
+      ],
+      "lat": 41.260168,
+      "lng": -96.020911
+    },
+    {
+      "id": "ooh-de-lally",
+      "name": "Ooh De Lally",
+      "url": "https://www.oohdelally.org/menu",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Dinner",
+      "area": "Central & Dundee",
+      "neighborhood": "Dundee",
+      "address": "4916 Underwood Ave",
+      "style": "nonprofit restaurant, sit-down",
+      "locationSummary": "Dundee · 4916 Underwood Ave · nonprofit restaurant, sit-down",
+      "detail": "The menu marks vegan dishes: roasted butternut squash soup with whipped tofu, and a vegan mac and cheese made with cashew cream and shaved walnuts. The Sunday brunch buffet includes a vegan sweet potato hash. The regular mac and cheese can be made vegan if you ask.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Dundee",
+          "address": "4916 Underwood Ave",
+          "city": "Omaha",
+          "lat": 41.265151,
+          "lng": -95.988381
+        }
+      ],
+      "lat": 41.265151,
+      "lng": -95.988381
+    },
+    {
+      "id": "ecreamery",
+      "name": "eCreamery",
+      "url": "https://ecreamery.com/collections/ecreamery-omaha-dundee-parlor",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Coffee & sweets",
+      "area": "Central & Dundee",
+      "neighborhood": "Dundee",
+      "address": "5001 Underwood Ave",
+      "style": "ice cream parlor",
+      "locationSummary": "Dundee · 5001 Underwood Ave · ice cream parlor",
+      "detail": "The Dundee parlor's flavor list has a Vegan section with chocolate hazelnut oatmilk ice cream, plus sorbets such as triple berry and green apple. Reddit locals named eCreamery for vegan ice cream.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Dundee",
+          "address": "5001 Underwood Ave",
+          "city": "Omaha",
+          "lat": 41.264982,
+          "lng": -95.990447
+        }
+      ],
+      "lat": 41.264982,
+      "lng": -95.990447
+    },
+    {
+      "id": "okra-african-grill",
+      "name": "Okra African Grill",
+      "url": "https://okraafricangrill.com/menu/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Casual",
+      "area": "Central & Dundee",
+      "neighborhood": "Central Omaha",
+      "address": "608 S 72nd St",
+      "style": "West African, casual",
+      "locationSummary": "Central Omaha · 608 S 72nd St · West African, casual",
+      "detail": "The menu names vegan dishes: Vegan Jellof (red rice, tofu, plantains), Vegan Fufu with tofu and peanut butter sauce, and Vegan Ablo with black-eyed peas. Build-your-own bowls can be made with rice, beans, plantains and vegetables.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Central Omaha",
+          "address": "608 S 72nd St",
+          "city": "Omaha",
+          "lat": 41.255094,
+          "lng": -96.024021
+        }
+      ],
+      "lat": 41.255094,
+      "lng": -96.024021
+    },
+    {
+      "id": "hokkaido-ramen-house-and-izakaya",
+      "name": "Hokkaido Ramen House & Izakaya",
+      "url": "https://www.hokkaidoramen.life/restaurants/aksarben-hokkaido-ramen-house.php",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Casual",
+      "area": "Central & Dundee",
+      "neighborhood": "Aksarben",
+      "address": "1303 S 72nd St",
+      "style": "ramen and sushi",
+      "locationSummary": "Aksarben · 1303 S 72nd St · ramen and sushi",
+      "detail": "The menu describes the Veggie Ramen as having a vegan soybean base and broth, with steamed tofu, bok choy and mushrooms. There are also veggie gyoza and veggie spring rolls. A 2026 local roundup notes vegan ramen options here.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Aksarben",
+          "address": "1303 S 72nd St",
+          "city": "Omaha",
+          "lat": 41.246126,
+          "lng": -96.023062
+        }
+      ],
+      "lat": 41.246126,
+      "lng": -96.023062
+    },
+    {
+      "id": "vis-major-brewing",
+      "name": "Vis Major Brewing",
+      "url": "https://www.vismajorbrewing.com/food-and-cocktails",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Casual",
+      "area": "Midtown & Blackstone",
+      "neighborhood": "Midtown",
+      "address": "3501 Center St",
+      "style": "brewery with pizza",
+      "locationSummary": "Midtown · 3501 Center St · brewery with pizza",
+      "detail": "The menu lists a Vegan Pizza with pesto, spinach, caramelized onion, roasted garlic, black olive and portabella, and it comes without cheese unless you add it. Vegan mozzarella, vegan chorizo and vegan spicy Italian sausage are add-ons, and the pretzel can be swapped to marinara or pesto for a vegan option. A Reddit commenter said a friend likes Vis Major for its vegan options.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Midtown",
+          "address": "3501 Center St",
+          "city": "Omaha",
+          "lat": 41.241419,
+          "lng": -95.964461
+        }
+      ],
+      "lat": 41.241419,
+      "lng": -95.964461
+    },
+    {
+      "id": "the-brunch-box",
+      "name": "The Brunch Box",
+      "url": "https://www.brunchboxomaha.com/hours-location",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Breakfast & lunch",
+      "area": "Downtown & Old Market",
+      "neighborhood": "Capitol District",
+      "address": "225 N 12th St",
+      "style": "brunch, also open late Fridays",
+      "locationSummary": "Capitol District · 225 N 12th St · brunch, also open late Fridays",
+      "detail": "It has a full vegan section: vegan breakfast burrito, vegan biscuits and gravy, vegan mac and cheese, vegan chicken and waffle sandwich, vegan breakfast pizza, and vegan cinnamon rolls. Its site says every entrée can be made vegan. A Reddit commenter called its vegan breakfast spicy chorizo burrito the best. The Old Market location closed in 2025, so go to the Capitol District.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Capitol District",
+          "address": "225 N 12th St",
+          "city": "Omaha",
+          "lat": 41.261334,
+          "lng": -95.931533
+        }
+      ],
+      "lat": 41.261334,
+      "lng": -95.931533
+    },
+    {
+      "id": "gather",
+      "name": "Gather",
+      "url": "https://gather-omaha.com/menu/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Dinner",
+      "area": "Downtown & Old Market",
+      "neighborhood": "Old Market",
+      "address": "1108 Howard St",
+      "style": "farm-to-table, sit-down",
+      "locationSummary": "Old Market · 1108 Howard St · farm-to-table, sit-down",
+      "detail": "The menu marks its Thai noodles vegan: udon in coconut-lemongrass broth with mushrooms and bok choy grown on its on-site farm. HappyCow also mentions roasted carrots with cashew cheese and a vegan patty, and one dish notes a vegan option is available. A good sit-down dinner choice.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Old Market",
+          "address": "1108 Howard St",
+          "city": "Omaha",
+          "lat": 41.255627,
+          "lng": -95.931086
+        }
+      ],
+      "lat": 41.255627,
+      "lng": -95.931086
+    },
+    {
+      "id": "dolomiti-pizzeria-and-enoteca",
+      "name": "Dolomiti Pizzeria & Enoteca",
+      "url": "https://www.toasttab.com/local/order/dolomiti-pizzeria-and-enoteca-1229-millwork-avenue",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Dinner",
+      "area": "Downtown & Old Market",
+      "neighborhood": "Millwork Commons",
+      "address": "1105 N 13th St",
+      "style": "wood-fired sourdough pizza",
+      "locationSummary": "Millwork Commons · 1105 N 13th St · wood-fired sourdough pizza",
+      "detail": "A Reddit commenter said Dolomiti has vegan cheese, that the sourdough crust is vegan friendly, and that some appetizers work too. Vegan cheese isn't listed on its online menu, so ask for it. The white bean hummus with vegetables is a starter to check. Closed Mondays.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Millwork Commons",
+          "address": "1105 N 13th St",
+          "city": "Omaha",
+          "lat": 41.270325,
+          "lng": -95.932953
+        }
+      ],
+      "lat": 41.270325,
+      "lng": -95.932953
+    },
+    {
+      "id": "blatt-beer-and-table",
+      "name": "Blatt Beer & Table",
+      "url": "https://www.blattbeer.com/food-north-downtown",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Casual",
+      "area": "Downtown & Old Market",
+      "neighborhood": "North downtown, plus Westroads",
+      "address": "610 N 12th St",
+      "style": "beer hall",
+      "locationSummary": "North downtown · 610 N 12th St, plus Westroads · beer hall",
+      "detail": "The menu marks the Root Burger vegan: red quinoa and roasted beet patty, oat-topped bun and veganaise. HappyCow also mentions beet hummus. Note that items marked VG here mean vegetarian, not vegan; the brussels sprouts marked VG come with honey mustard and parmesan.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "North downtown",
+          "address": "610 N 12th St",
+          "city": "Omaha",
+          "lat": 41.259935,
+          "lng": -95.931828
+        },
+        {
+          "label": "Westroads",
+          "address": "10000 California St",
+          "city": "Omaha",
+          "lat": 41.267098,
+          "lng": -96.066519
+        }
+      ],
+      "lat": 41.259935,
+      "lng": -95.931828
+    },
+    {
+      "id": "memoir",
+      "name": "Memoir",
+      "url": "https://www.ourmemoir.com/main",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Dinner",
+      "area": "Downtown & Old Market",
+      "neighborhood": "Downtown",
+      "address": "930 Harney St",
+      "style": "grill and sushi, sit-down",
+      "locationSummary": "Downtown · 930 Harney St · grill and sushi, sit-down",
+      "detail": "The menu says the gemelli pesto pasta can be made vegan. Memoir also serves a Bīto vegan maki, which one reviewer found good with a little smoky flavor. Vegan choices are fewer here than at the dedicated spots.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Downtown",
+          "address": "930 Harney St",
+          "city": "Omaha",
+          "lat": 41.256726,
+          "lng": -95.929
+        }
+      ],
+      "lat": 41.256726,
+      "lng": -95.929
+    },
+    {
+      "id": "flavors-indian-cuisine",
+      "name": "Flavors Indian Cuisine",
+      "url": "https://www.flavorsindiancuisinene.com/menu",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Dinner",
+      "area": "Downtown & Old Market",
+      "neighborhood": "Downtown",
+      "address": "1901 Farnam St",
+      "style": "Indian",
+      "locationSummary": "Downtown · 1901 Farnam St · Indian",
+      "detail": "The menu has many vegetable dishes, such as chana masala, aloo gobi, vegetable biryani and vegetable samosas, but doesn't mark which are vegan. HappyCow says to specify vegan because some dishes may not be vegan by default, and that the buffet doesn't have vegan options, so order from the regular menu.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Downtown",
+          "address": "1901 Farnam St",
+          "city": "Omaha",
+          "lat": 41.257541,
+          "lng": -95.941303
+        }
+      ],
+      "lat": 41.257541,
+      "lng": -95.941303
+    },
+    {
+      "id": "three-happiness-express",
+      "name": "Three Happiness Express",
+      "url": "https://3happinessomaha.com/menu",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Casual",
+      "area": "Midtown & Blackstone",
+      "neighborhood": "Midtown",
+      "address": "5107 Leavenworth St",
+      "style": "Chinese",
+      "locationSummary": "Midtown · 5107 Leavenworth St · Chinese",
+      "detail": "The menu has an Entrées - Vegan Dishes section, which lists sweet and sour tofu served with rice and a vegetable spring roll. The separate vegetable tofu dishes aren't marked vegan, and honey tofu contains honey. A 2025 Reddit comment listed Three Happiness among places with good vegan options.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Midtown",
+          "address": "5107 Leavenworth St",
+          "city": "Omaha",
+          "lat": 41.252123,
+          "lng": -95.992768
+        }
+      ],
+      "lat": 41.252123,
+      "lng": -95.992768
+    },
+    {
+      "id": "fizzy-s-fountain-and-liquors",
+      "name": "Fizzy's Fountain & Liquors",
+      "url": "https://www.fizzysomaha.com/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Dinner",
+      "area": "Downtown & Old Market",
+      "neighborhood": "Little Bohemia",
+      "address": "1408 S 13th St",
+      "style": "retro diner bar, 21+",
+      "locationSummary": "Little Bohemia · 1408 S 13th St · retro diner bar, 21+",
+      "detail": "Review listings mention a vegan meatloaf and a veggie burger; confirm the veggie burger is vegan when ordering. A 2025 Reddit comment listed Fizzy's among places with good vegan options. Closed Mondays and Tuesdays, and no kids allowed.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Little Bohemia",
+          "address": "1408 S 13th St",
+          "city": "Omaha",
+          "lat": 41.245344,
+          "lng": -95.933815
+        }
+      ],
+      "lat": 41.245344,
+      "lng": -95.933815
+    }
+  ],
+  "closedSpots": [
+    {
+      "name": "Modern Love",
+      "area": "Midtown",
+      "note": "Closed at the end of December 2024."
+    },
+    {
+      "name": "Fifth House",
+      "area": "Blackstone",
+      "note": "Vegan restaurant from a former Modern Love chef; closed in 2026."
+    },
+    {
+      "name": "Fauxmaha",
+      "area": "Omaha",
+      "note": "Permanently closed."
+    },
+    {
+      "name": "Little Ve's",
+      "area": "Omaha",
+      "note": "Permanently closed."
+    },
+    {
+      "name": "Oasis Falafel",
+      "area": "Omaha",
+      "note": "Permanently closed."
+    },
+    {
+      "name": "Cinnaholic",
+      "area": "Gretna",
+      "note": "Location near the Gretna outlets is closed."
+    },
+    {
+      "name": "Café Postale",
+      "area": "Downtown",
+      "note": "Closed on November 30, 2026."
+    },
+    {
+      "name": "Countryside Cones",
+      "area": "West Omaha",
+      "note": "Closed in October 2025."
+    }
+  ],
+  "excludedOrUnverified": [
+    {
+      "name": "Circo",
+      "area": "West Omaha",
+      "reason": "No confirmed vegan items found on menu."
+    },
+    {
+      "name": "M's Pub",
+      "area": "Old Market",
+      "reason": "Listing sites tag it vegan, but menu PDF shows no vegan items."
+    },
+    {
+      "name": "Astoria Biryani House",
+      "area": "Omaha",
+      "reason": "Site links to Vegan Options, but specific vegan dishes could not be confirmed."
+    },
+    {
+      "name": "Hook & Lime",
+      "area": "North Downtown",
+      "reason": "Only clearly confirmed vegan item was a vegan cheesecake (plus HappyCow mention of starters)."
+    },
+    {
+      "name": "Fig.",
+      "area": "Downtown",
+      "reason": "Only marks a spring salad, chia pudding, and hummus vegan — too limited for a full meal."
+    },
+    {
+      "name": "712 Eat + Drink",
+      "area": "Council Bluffs",
+      "reason": "Vegetarian dishes come with cheese; no dedicated vegan menu confirmed."
+    },
+    {
+      "name": "Talus Spirits & Sustenance",
+      "area": "Papillion",
+      "reason": "No vegan items found on menu."
+    },
+    {
+      "name": "Thai Orchids",
+      "area": "La Vista",
+      "reason": "Described as having vegan options, but no specific vegan dishes could be verified."
+    },
+    {
+      "name": "Proper Plant",
+      "area": "Omaha (pop-up)",
+      "reason": "Could not confirm active in late 2026; latest posts from late 2024 and online ordering disabled."
+    }
+  ]
+}
