@@ -101,7 +101,59 @@
     <p><a href="/">Back to Erik Dodge</a></p>
   </footer>
 
+  <dialog class="recommend" id="recommend" aria-labelledby="recommend-heading">
+    <form id="recommend-form" class="recommend-form">
+      <div class="recommend-head">
+        <div>
+          <p class="kicker">You found the back door</p>
+          <h2 id="recommend-heading">Send a recommendation</h2>
+        </div>
+        <button type="button" class="recommend-close" id="recommend-close" aria-label="Close">×</button>
+      </div>
+
+      <fieldset class="recommend-kind">
+        <legend>What kind of update is this?</legend>
+        <label><input type="radio" name="kind" value="fix" checked> Fix an existing place</label>
+        <label><input type="radio" name="kind" value="new"> Add a new place</label>
+      </fieldset>
+
+      <label class="recommend-field" id="recommend-existing-field">
+        <span>Which place?</span>
+        <select id="recommend-existing" required></select>
+      </label>
+
+      <label class="recommend-field" id="recommend-new-field" hidden>
+        <span>Place name</span>
+        <input id="recommend-new" type="text" maxlength="120" autocomplete="off" disabled>
+      </label>
+
+      <label class="recommend-field" id="recommend-where-field" hidden>
+        <span>Address or website <em>(optional)</em></span>
+        <input id="recommend-where" type="text" maxlength="200" autocomplete="off">
+      </label>
+
+      <label class="recommend-field">
+        <span id="recommend-details-label">What should change?</span>
+        <textarea id="recommend-details" rows="4" maxlength="1500" required></textarea>
+      </label>
+
+      <label class="recommend-field">
+        <span>Your name <em>(optional)</em></span>
+        <input id="recommend-name" type="text" maxlength="80" autocomplete="name">
+      </label>
+
+      <p class="recommend-hint">This opens your email app with the recommendation filled in. Press send there to finish.</p>
+      <button type="submit" class="recommend-submit">Open in email</button>
+
+      <div class="recommend-fallback" id="recommend-fallback" role="status" hidden>
+        <p>If your email app didn't open, <a id="recommend-link" href="mailto:">try again</a> or copy the message and send it to <span id="recommend-address"></span>.</p>
+        <button type="button" class="chip" id="recommend-copy">Copy message</button>
+      </div>
+    </form>
+  </dialog>
+
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <script src="app.js"></script>
+  <script src="recommend.js"></script>
 </body>
 </html>
