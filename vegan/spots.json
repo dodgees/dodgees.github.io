@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "title": "Vegan spots around Omaha",
-    "city": "Omaha, NE and nearby",
+    "title": "Vegan spots around Omaha and Lincoln",
+    "city": "Omaha and Lincoln, NE",
     "verifiedAsOf": "2026-12-28",
-    "totalOpenSpots": 48,
+    "totalOpenSpots": 68,
     "countsByDiet": {
-      "vegan": 2,
-      "plant": 1,
-      "friendly": 45
+      "vegan": 4,
+      "plant": 2,
+      "friendly": 62
     },
     "dietLabels": {
       "vegan": "100% vegan",
@@ -27,7 +27,9 @@
       "Downtown & Old Market",
       "Central & Dundee",
       "South Omaha",
-      "Elkhorn"
+      "Elkhorn",
+      "North Omaha",
+      "Lincoln"
     ],
     "sources": [
       {
@@ -37,6 +39,14 @@
       {
         "name": "Omaha Guidebook vegan list",
         "url": "https://www.omahaguidebook.com/topics/vegan-vegetarian-omaha-restaurants"
+      },
+      {
+        "name": "r/lincoln vegan threads",
+        "url": "https://www.reddit.com/r/lincoln/comments/1jm8w2j/restaurant_with_vegan_options/"
+      },
+      {
+        "name": "Vegan Lifestyle Lincoln guide",
+        "url": "https://vegan-life-style.com/vegan-restaurants-lincoln-ne/"
       }
     ]
   },
@@ -1358,6 +1368,540 @@
       ],
       "lat": 41.245344,
       "lng": -95.933815
+    },
+    {
+      "id": "pepes-bistro",
+      "name": "Pepe's Bistro",
+      "url": "https://pepesbistro.com/",
+      "diet": "plant",
+      "dietLabel": "Plant-based",
+      "category": "Breakfast & lunch",
+      "area": "Lincoln",
+      "neighborhood": "Near South",
+      "address": "1311 S 11th St",
+      "style": "vegetarian and vegan Mexican-inspired lunch bistro",
+      "locationSummary": "Near South · 1311 S 11th St · vegetarian and vegan Mexican-inspired lunch bistro",
+      "detail": "Lincoln's best-known vegetarian and vegan kitchen, with a seasonal, farm-to-table menu. Current menu items marked vegan include Mom's Tacos with vegan jack cheese, nachos with vegan cashew queso, the Curry Taco Bowl, The Pepe burrito and the torta of the day, plus avocado cheesecake and coconut almond horchata. Open Wednesday to Saturday 11 AM to 3 PM. Reddit locals regularly name it a top vegan pick, and one called it the choice when you're feeling fancy. Pepe's vegan food is also sold at Goldenrod Pastries and The Coffee Roaster.",
+      "topPick": "Best plant-based lunch in Lincoln",
+      "locations": [
+        {
+          "label": "Near South",
+          "address": "1311 S 11th St",
+          "city": "Lincoln",
+          "lat": 40.799989,
+          "lng": -96.705896
+        }
+      ],
+      "lat": 40.799989,
+      "lng": -96.705896
+    },
+    {
+      "id": "honest-and-sweet",
+      "name": "Honest & Sweet",
+      "url": "https://honestnsweet.com/",
+      "diet": "vegan",
+      "dietLabel": "100% vegan",
+      "category": "Coffee & sweets",
+      "area": "Lincoln",
+      "neighborhood": "Southwest Lincoln",
+      "address": "300 Speedway Cir, Suite 155",
+      "style": "vegan bake stand inside Corn Coast Co.",
+      "locationSummary": "Southwest Lincoln · 300 Speedway Cir, Suite 155 · vegan bake stand inside Corn Coast Co.",
+      "detail": "Plant-based, vegan, gluten-free and refined sugar-free treats, sold from a bake stand inside the Corn Coast Co. facility. Cookies include tahini chocolate chip, maple pecan and double chocolate chip, plus candied nuts and organic lemonade. It's a small stand rather than a sit-down bakery, and the site doesn't post hours, so check before going.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Southwest Lincoln",
+          "address": "300 Speedway Cir, Suite 155",
+          "city": "Lincoln",
+          "lat": 40.785069,
+          "lng": -96.718175
+        }
+      ],
+      "lat": 40.785069,
+      "lng": -96.718175
+    },
+    {
+      "id": "the-hub-cafe",
+      "name": "The Hub Cafe",
+      "url": "https://www.hubcafelincoln.com/menu/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Breakfast & lunch",
+      "area": "Lincoln",
+      "neighborhood": "Union Plaza",
+      "address": "250 N 21st St, Suite 3",
+      "style": "farm-to-table breakfast and lunch café",
+      "locationSummary": "Union Plaza · 250 N 21st St, Suite 3 · farm-to-table breakfast and lunch café",
+      "detail": "The menu key marks dishes that are vegan or can be made vegan, so ask for the vegan version. Good bets are the avocado and preserved lemon toast, the blueberry power bowl and the kale salad. Breakfast and lunch run 7:30 AM to 2:30 PM Tuesday to Friday, with dinner Wednesday to Friday 5 to 9 PM. Closed Saturday to Monday. Seating looks out on the bike path by the park.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Union Plaza",
+          "address": "250 N 21st St, Suite 3",
+          "city": "Lincoln",
+          "lat": 40.81563,
+          "lng": -96.690716
+        }
+      ],
+      "lat": 40.81563,
+      "lng": -96.690716
+    },
+    {
+      "id": "grateful-bread",
+      "name": "Grateful Bread - Freakbeat Vegetarian",
+      "url": "https://www.restaurantji.com/ne/lincoln/grateful-bread-freakbeat-vegetarian-/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Breakfast & lunch",
+      "area": "Lincoln",
+      "neighborhood": "Near South",
+      "address": "1625 S 17th St",
+      "style": "quirky vegetarian soup, mac and cheese and scone café",
+      "locationSummary": "Near South · 1625 S 17th St · quirky vegetarian soup, mac and cheese and scone café",
+      "detail": "Vegetarian comfort-food spot that Reddit locals list among Lincoln's vegan-friendly places. Its own posts mark vegan soups with a (v), such as creamy broccoli, split pea, curried red lentil, cream of mushroom and Moroccan tomato, and reviewers praise a vegan cinnamon roll. Expect a line, and bring cash. Open only Thursday and Sunday, 10 AM to 2 PM.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Near South",
+          "address": "1625 S 17th St",
+          "city": "Lincoln",
+          "lat": 40.796613,
+          "lng": -96.696819
+        }
+      ],
+      "lat": 40.796613,
+      "lng": -96.696819
+    },
+    {
+      "id": "cafe-botanica-lincoln",
+      "name": "Cafe Botanica (The Preserve)",
+      "url": "https://www.cafe-botanica.com/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Breakfast & lunch",
+      "area": "Lincoln",
+      "neighborhood": "Southeast Lincoln",
+      "address": "7811 Pioneers Blvd",
+      "style": "smoothie, juice and healthy-food café",
+      "locationSummary": "Southeast Lincoln · 7811 Pioneers Blvd · smoothie, juice and healthy-food café",
+      "detail": "The café says many of its smoothies, juices, bowls, salads, wraps and toast options can be made vegan. A Lincoln customer wrote that his wife, who eats vegan and gluten-free, gets the Veggies Only wrap on a gluten-free tortilla. Several smoothie bowls list honey, so ask for it to be left off.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Southeast Lincoln",
+          "address": "7811 Pioneers Blvd",
+          "city": "Lincoln",
+          "lat": 40.769598,
+          "lng": -96.613546
+        }
+      ],
+      "lat": 40.769598,
+      "lng": -96.613546
+    },
+    {
+      "id": "blue-sushi-sake-grill-lincoln",
+      "name": "Blue Sushi Sake Grill (Lincoln Haymarket)",
+      "url": "https://bluesushisakegrill.com/locations-home/lincoln-haymarket",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Dinner",
+      "area": "Lincoln",
+      "neighborhood": "Haymarket",
+      "address": "808 R St, Suite 200",
+      "style": "sushi restaurant, sit-down",
+      "locationSummary": "Haymarket · 808 R St, Suite 200 · sushi restaurant, sit-down",
+      "detail": "The Lincoln branch of the Omaha favorite. Vegan dishes are marked VG on the menu: vegan nigiri, tofu lettuce wraps, the vegan tuna tower, and rolls such as the Eden Roll, Thai Hippie, Prince Roll and Vegan Hot Popper, plus kombu miso soup and seaweed salad. A 2025 r/lincoln comment recommended Blue Sushi or Blue Orchid. Open daily; Monday to Thursday 11 AM to 9:30 PM.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Haymarket",
+          "address": "808 R St, Suite 200",
+          "city": "Lincoln",
+          "lat": 40.817352,
+          "lng": -96.709472
+        }
+      ],
+      "lat": 40.817352,
+      "lng": -96.709472
+    },
+    {
+      "id": "kripa-indian-and-nepali",
+      "name": "Kripa Indian & Nepali Cuisine",
+      "url": "https://kripaindiancuisine.com/menu",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Dinner",
+      "area": "Lincoln",
+      "neighborhood": "East Lincoln",
+      "address": "8320 Northwoods Dr #100",
+      "style": "Indian and Nepali, sit-down",
+      "locationSummary": "East Lincoln · 8320 Northwoods Dr #100 · Indian and Nepali, sit-down",
+      "detail": "The menu marks dishes Vegan, Dairy-Free and Gluten-Free. Vegan picks include tadka daal, aloo gobi, okra (bhindi), mixed vegetable curry, lentil soup, veggie samosa, onion pakora, gobi manchurian and papadum, and every entrée comes with vegan basmati rice. Watch for cream dishes such as daal makhani and chana cream masala. A December 2026 Reddit comment called it one of the best meals in town, with lots of vegetarian options.",
+      "topPick": "Best sit-down dinner in Lincoln",
+      "locations": [
+        {
+          "label": "East Lincoln",
+          "address": "8320 Northwoods Dr #100",
+          "city": "Lincoln",
+          "lat": 40.827657,
+          "lng": -96.606537
+        }
+      ],
+      "lat": 40.827657,
+      "lng": -96.606537
+    },
+    {
+      "id": "tiru-ethiopian",
+      "name": "Tiru Ethiopian Restaurant",
+      "url": "https://tirurestaurant.com/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Dinner",
+      "area": "Lincoln",
+      "neighborhood": "Near UNL campus",
+      "address": "2630 Orchard St #3",
+      "style": "Ethiopian, family-owned",
+      "locationSummary": "Near UNL campus · 2630 Orchard St #3 · Ethiopian, family-owned",
+      "detail": "The menu lists a Beyaynetu vegan combo: split pea stew, spicy red lentils, collard greens, cabbage, whole lentils, shiro, green beans, potato stew, beets and salad, served on teff injera. Also lentil sambusas, lentil soup, and shiro, key misir and alicha stews; ask for shiro made with oil rather than spiced butter. Closed Mondays. A small, modest space.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Near UNL campus",
+          "address": "2630 Orchard St #3",
+          "city": "Lincoln",
+          "lat": 40.82549,
+          "lng": -96.682556
+        }
+      ],
+      "lat": 40.82549,
+      "lng": -96.682556
+    },
+    {
+      "id": "blue-orchid-thai",
+      "name": "Blue Orchid Thai Restaurant",
+      "url": "https://blueorchidrestaurant.blue/menu/blue-orchid-thai",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Dinner",
+      "area": "Lincoln",
+      "neighborhood": "Haymarket",
+      "address": "129 N 10th St",
+      "style": "Thai, sit-down",
+      "locationSummary": "Haymarket · 129 N 10th St · Thai, sit-down",
+      "detail": "Vegetable stir fries such as Asian Delight, Thai Basil and Sweet Pineapple, curries, tofu spring rolls and fried tofu on the side. The menu doesn't mark vegan dishes, and Thai cooking often uses fish sauce or egg, so ask for tofu and no fish sauce or egg. A 2025 r/lincoln comment recommended Blue Sushi or Blue Orchid.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Haymarket",
+          "address": "129 N 10th St",
+          "city": "Lincoln",
+          "lat": 40.814341,
+          "lng": -96.707716
+        }
+      ],
+      "lat": 40.814341,
+      "lng": -96.707716
+    },
+    {
+      "id": "yiayias-pizza-downtown",
+      "name": "Yia Yia's Pizza (Downtown)",
+      "url": "https://yiayiaslincoln.com/locations/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Casual",
+      "area": "Lincoln",
+      "neighborhood": "Downtown",
+      "address": "1423 O St",
+      "style": "pizza bar",
+      "locationSummary": "Downtown · 1423 O St · pizza bar",
+      "detail": "The downtown ordering menu has a Create Your Own Vegan Pizza called The Eastern: vegan cheese, your choice of sauce and any three toppings. A 2025 r/lincoln comment listed Yia Yia's among places with vegan pizza. The downtown location reopened after a closure.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Downtown",
+          "address": "1423 O St",
+          "city": "Lincoln",
+          "lat": 40.813252,
+          "lng": -96.700478
+        }
+      ],
+      "lat": 40.813252,
+      "lng": -96.700478
+    },
+    {
+      "id": "mellow-mushroom-lincoln",
+      "name": "Mellow Mushroom (Lincoln)",
+      "url": "https://www.mellowmushroom.com/locations/ne/lincoln/601-r-st/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Casual",
+      "area": "Lincoln",
+      "neighborhood": "Railyard",
+      "address": "601 R St, Suite 110",
+      "style": "pizza and beer",
+      "locationSummary": "Railyard · 601 R St, Suite 110 · pizza and beer",
+      "detail": "The Lincoln location says many of its pizzas can be made gluten-free or vegan. Order vegan cheese and check the sauce and toppings. A 2025 r/lincoln comment listed Mellow Mushroom among places with vegan pizza. Open daily from 11 AM, with a patio and 32 draft beers.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Railyard",
+          "address": "601 R St, Suite 110",
+          "city": "Lincoln",
+          "lat": 40.816602,
+          "lng": -96.712142
+        }
+      ],
+      "lat": 40.816602,
+      "lng": -96.712142
+    },
+    {
+      "id": "toppers-pizza-lincoln",
+      "name": "Toppers Pizza (Lincoln)",
+      "url": "https://www.toppers.com/vegan-friendly-choices/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Casual",
+      "area": "Lincoln",
+      "neighborhood": "Downtown",
+      "address": "1226 P St",
+      "style": "pizza, delivery and takeout",
+      "locationSummary": "Downtown · 1226 P St · pizza, delivery and takeout",
+      "detail": "Toppers has a plant-powered menu with dairy-free Follow Your Heart mozzarella and Field Roast plant-based pepperoni, plus vegan-friendly crusts and sauces. A 2025 r/lincoln comment said Toppers had just added vegan pepperoni. Mostly a delivery and takeout stop.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Downtown",
+          "address": "1226 P St",
+          "city": "Lincoln",
+          "lat": 40.814903,
+          "lng": -96.703188
+        }
+      ],
+      "lat": 40.814903,
+      "lng": -96.703188
+    },
+    {
+      "id": "hopcat-lincoln",
+      "name": "HopCat (Lincoln)",
+      "url": "https://order.hopcat.com/menu/hopcat-linc",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Casual",
+      "area": "Lincoln",
+      "neighborhood": "Haymarket",
+      "address": "601 P St, Suite 105",
+      "style": "brewpub",
+      "locationSummary": "Haymarket · 601 P St, Suite 105 · brewpub",
+      "detail": "The Lincoln menu lists an Impossible Burger marked {V}: a plant-based patty with vegan jalapeño aioli, tomatoes, pickled red onion and arugula on a pretzel bun. A 2025 r/lincoln comment said HopCat has a very good vegan burger and vegan tacos; confirm the tacos are still on the menu. Open until 11 PM.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Haymarket",
+          "address": "601 P St, Suite 105",
+          "city": "Lincoln",
+          "lat": 40.814386,
+          "lng": -96.712213
+        }
+      ],
+      "lat": 40.814386,
+      "lng": -96.712213
+    },
+    {
+      "id": "pho-factory",
+      "name": "Pho Factory",
+      "url": "https://www.phofactorylincoln.com/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Casual",
+      "area": "Lincoln",
+      "neighborhood": "Near UNL campus",
+      "address": "940 N 26th St, Suite 206",
+      "style": "Vietnamese restaurant and bar",
+      "locationSummary": "Near UNL campus · 940 N 26th St, Suite 206 · Vietnamese restaurant and bar",
+      "detail": "HappyCow says Pho Factory serves a vegan pho with vegetable broth and tofu, and marks vegan options with a leaf on the menu. Menu listings include a tofu pho with white or fried tofu. Confirm the broth is vegetable, since the standard pho broth is beef. Open Monday to Saturday 11 AM to 9 PM and Sunday 10 AM to 8 PM.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Near UNL campus",
+          "address": "940 N 26th St, Suite 206",
+          "city": "Lincoln",
+          "lat": 40.822854,
+          "lng": -96.683216
+        }
+      ],
+      "lat": 40.822854,
+      "lng": -96.683216
+    },
+    {
+      "id": "fattoush-restaurant",
+      "name": "Fattoush Restaurant",
+      "url": "https://www.restaurantji.com/ne/lincoln/fattoush-restaurant-/",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Casual",
+      "area": "Lincoln",
+      "neighborhood": "Near UNL campus",
+      "address": "313 N 27th St",
+      "style": "Iraqi and Middle Eastern, casual",
+      "locationSummary": "Near UNL campus · 313 N 27th St · Iraqi and Middle Eastern, casual",
+      "detail": "Middle Eastern spot with falafel plates and wraps, hummus and lentil soup, and listings note vegan options. Ask which dips and sides are vegan. Casual, with food served on paper plates and complimentary hot tea. Closed Mondays; open 11 AM to 9 PM the other days.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Near UNL campus",
+          "address": "313 N 27th St",
+          "city": "Lincoln",
+          "lat": 40.816114,
+          "lng": -96.682588
+        }
+      ],
+      "lat": 40.816114,
+      "lng": -96.682588
+    },
+    {
+      "id": "goldenrod-pastries",
+      "name": "Goldenrod Pastries",
+      "url": "https://www.goldenrodpastries.com/pastries",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Coffee & sweets",
+      "area": "Lincoln",
+      "neighborhood": "South Lincoln",
+      "address": "3947 S 48th St",
+      "style": "gluten-free, dairy-free and vegan bakery",
+      "locationSummary": "South Lincoln · 3947 S 48th St · gluten-free, dairy-free and vegan bakery",
+      "detail": "The pastry menu marks vegan items with a V: cinnamon rolls, a gluten-free cinnamon roll, glazed donuts, brownies, French silk pie cups, cardamom twists, Boston cream buns, peach coffee cake, fruit crumble buns and the Babe Bar. All cake flavors can be made vegan. It also sells Pepe's Bistro vegan food. Not a nut-free kitchen. Closed Mondays.",
+      "topPick": "Best bakery stop in Lincoln",
+      "locations": [
+        {
+          "label": "South Lincoln",
+          "address": "3947 S 48th St",
+          "city": "Lincoln",
+          "lat": 40.77307,
+          "lng": -96.654283
+        }
+      ],
+      "lat": 40.77307,
+      "lng": -96.654283
+    },
+    {
+      "id": "402-creamery",
+      "name": "402 Creamery",
+      "url": "https://402creamery.com/pages/our-flavors",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Coffee & sweets",
+      "area": "Lincoln",
+      "neighborhood": "Telegraph District, plus Fallbrook and Village Gardens",
+      "address": "330 S 21st St, Suite 101",
+      "style": "homemade ice cream scoop shop",
+      "locationSummary": "Telegraph District, plus Fallbrook and Village Gardens · 330 S 21st St, Suite 101 · homemade ice cream scoop shop",
+      "detail": "Flavors are marked on the board. Peanut butter chocolate chip is marked vegan, dairy-free and gluten-free, and lemon blueberry is marked dairy-free and gluten-free; the December seasonal Jingle Bell Choc is dairy-free. Three Lincoln shops: Telegraph near downtown, Fallbrook in north Lincoln and Village Gardens in south Lincoln. Shared equipment means possible cross-contact.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Telegraph District",
+          "address": "330 S 21st St, Suite 101",
+          "city": "Lincoln",
+          "lat": 40.810696,
+          "lng": -96.690095
+        },
+        {
+          "label": "Fallbrook",
+          "address": "570 Fallbrook Blvd, Suite 102",
+          "city": "Lincoln",
+          "lat": 40.877596,
+          "lng": -96.727127
+        },
+        {
+          "label": "Village Gardens",
+          "address": "7101 Kentwell Ln",
+          "city": "Lincoln",
+          "lat": 40.739538,
+          "lng": -96.640834
+        }
+      ],
+      "lat": 40.810696,
+      "lng": -96.690095
+    },
+    {
+      "id": "ivanna-cone",
+      "name": "Ivanna Cone",
+      "url": "https://downtownlincoln.org/go/ivanna-cone",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Coffee & sweets",
+      "area": "Lincoln",
+      "neighborhood": "Haymarket",
+      "address": "701 P St, Suite 100",
+      "style": "old-time soda fountain ice cream shop",
+      "locationSummary": "Haymarket · 701 P St, Suite 100 · old-time soda fountain ice cream shop",
+      "detail": "Family-owned handmade ice cream shop with an old-time soda shop look. Vegan sorbets and non-dairy flavors show up on the rotating board, so ask which flavors that day are vegan.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Haymarket",
+          "address": "701 P St, Suite 100",
+          "city": "Lincoln",
+          "lat": 40.814444,
+          "lng": -96.711092
+        }
+      ],
+      "lat": 40.814444,
+      "lng": -96.711092
+    },
+    {
+      "id": "the-waffle-cone-lincoln",
+      "name": "The Waffle Cone",
+      "url": "https://downtownlincoln.org/go/the-waffle-cone",
+      "diet": "friendly",
+      "dietLabel": "Vegan-friendly",
+      "category": "Coffee & sweets",
+      "area": "Lincoln",
+      "neighborhood": "Haymarket",
+      "address": "311 N 8th St, Suite 101",
+      "style": "locally owned ice cream shop",
+      "locationSummary": "Haymarket · 311 N 8th St, Suite 101 · locally owned ice cream shop",
+      "detail": "Downtown Lincoln's listing says dairy-free and vegan options are available, and the shop is open daily from noon to 10 PM. The November 2026 board listed two non-dairy sorbets, orange and black raspberry pomegranate.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Haymarket",
+          "address": "311 N 8th St, Suite 101",
+          "city": "Lincoln",
+          "lat": 40.816166,
+          "lng": -96.710311
+        }
+      ],
+      "lat": 40.816166,
+      "lng": -96.710311
+    },
+    {
+      "id": "conscious-comforts",
+      "name": "Conscious Comforts",
+      "url": "https://consciouscomforts.com",
+      "diet": "vegan",
+      "dietLabel": "100% vegan",
+      "category": "Coffee & sweets",
+      "area": "North Omaha",
+      "neighborhood": "Keystone",
+      "address": "2320 Keystone Dr",
+      "style": "100% vegan catering company and wholesale bakery, pickup by order",
+      "locationSummary": "Keystone · 2320 Keystone Dr · 100% vegan catering company and wholesale bakery, pickup by order",
+      "detail": "Founded by Lauren Wright and Alexis Jensen, this scratch kitchen makes everything plant-based and free of dairy, egg and meat, with many gluten-free, soy-free and sugar-free options. The online shop lists gluten-free breakfast burritos and breakfast sandwiches, cheesy corn mac, chickun salad, dill pickle potato salad, hummus, cinnamon and caramel pecan rolls, cake donuts, pop-tarts, brownies and a whole-food plant-based raw berry cheesecake, plus 2026 holiday pies, cookie dough and take-and-bake rolls. It is not a storefront: order online for pickup at the kitchen with 72 hours' notice, or stop by if the OPEN sign is on. Listing hours are Tuesday to Friday 9 AM to 5 PM and Saturday 9 to 11 AM. Its baked goods are also sold at Omaha shops such as Stir Coffee Bar, and it sells at summer farmers markets.",
+      "topPick": null,
+      "locations": [
+        {
+          "label": "Keystone",
+          "address": "2320 Keystone Dr",
+          "city": "Omaha",
+          "lat": 41.279528,
+          "lng": -96.045449
+        }
+      ],
+      "lat": 41.279528,
+      "lng": -96.045449
     }
   ],
   "closedSpots": [
@@ -1400,6 +1944,21 @@
       "name": "Countryside Cones",
       "area": "West Omaha",
       "note": "Closed in October 2025."
+    },
+    {
+      "name": "Rutabagas Comfort Food",
+      "area": "Lincoln (Meadowlane)",
+      "note": "All-vegan comfort food restaurant; closed to the public on January 4, 2026 and now pop-up only."
+    },
+    {
+      "name": "Naughty Buddha Burger Bar",
+      "area": "Lincoln",
+      "note": "Vegetarian burger bar with vegan options; the last Lincoln location closed in March 2025."
+    },
+    {
+      "name": "Juju's Vegan Cajun and Creole Cuisine",
+      "area": "Lincoln (Near South)",
+      "note": "Vegan Cajun restaurant; closed."
     }
   ],
   "excludedOrUnverified": [
@@ -1447,6 +2006,36 @@
       "name": "Proper Plant",
       "area": "Omaha (pop-up)",
       "reason": "Could not confirm active in late 2026; latest posts from late 2024 and online ordering disabled."
+    },
+    {
+      "name": "Early Bird (Lincoln)",
+      "area": "Lincoln",
+      "reason": "Listings mention vegan chorizo in breakfast nachos and tacos, but the Lincoln ordering menu did not confirm a vegan dish."
+    },
+    {
+      "name": "The Eatery",
+      "area": "Lincoln (South 48th St)",
+      "reason": "HappyCow says some dishes can be made vegan on request, but no vegan items were confirmed on a current menu."
+    },
+    {
+      "name": "Honest Abe's",
+      "area": "Lincoln",
+      "reason": "A vegan burger needs a requested vegan bun and patty, and a reviewer warned staff may not know which toppings are vegan."
+    },
+    {
+      "name": "Tandoor Indian Cuisine",
+      "area": "Lincoln",
+      "reason": "Menu marks dairy-free dishes, but the only item confirmed vegan was the vegetable samosa."
+    },
+    {
+      "name": "El Chaparro",
+      "area": "Lincoln",
+      "reason": "Tagged vegan-friendly on listing sites, but no specific vegan dishes were confirmed and beans may be made with lard."
+    },
+    {
+      "name": "The Rabbit Hole Bakery",
+      "area": "Lincoln (Downtown)",
+      "reason": "Vegan avocado brownies exist, but vegan availability varies by season."
     }
   ]
 }

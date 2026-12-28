@@ -146,7 +146,7 @@ h2 {
 h1 {
   margin: 0 0 0.75rem;
   font-size: clamp(2.3rem, 6vw, 4.1rem);
-  max-width: 12ch;
+  max-width: 16ch;
 }
 
 .lede {
@@ -315,7 +315,7 @@ main {
 
 .pick-row {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 0.7rem;
 }
 
@@ -840,7 +840,16 @@ footer a {
   }
 
   .pick-row {
-    grid-template-columns: 1fr;
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: 70%;
+    overflow-x: auto;
+    padding-bottom: 0.4rem;
+    scroll-snap-type: x mandatory;
+  }
+
+  .pick {
+    scroll-snap-align: start;
   }
 
   .recommend-form {

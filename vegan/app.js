@@ -158,9 +158,8 @@ function renderSources() {
     year: "numeric",
   });
   els.verified.textContent = `${metadata.totalOpenSpots} open spots, verified as of ${verifiedLabel}.`;
-  const sources = metadata.sources
-    .map((source) => `<a href="${escapeHtml(source.url)}">${escapeHtml(source.name)}</a>`)
-    .join(" and ");
+  const links = metadata.sources.map((source) => `<a href="${escapeHtml(source.url)}">${escapeHtml(source.name)}</a>`);
+  const sources = links.length > 1 ? `${links.slice(0, -1).join(", ")} and ${links.at(-1)}` : links.join("");
   els.sourceLine.innerHTML = `Started from ${sources}, then checked against current menus.`;
 }
 
@@ -188,7 +187,7 @@ function cardHtml(spot) {
         <h3><button type="button" data-focus="${escapeHtml(spot.id)}">${escapeHtml(spot.name)}</button></h3>
         <span class="badge ${escapeHtml(spot.diet)}">${escapeHtml(spot.dietLabel)}</span>
       </div>
-      <p class="meta">${escapeHtml(spot.category)} · ${escapeHtml(spot.locationSummary)}</p>
+      <p class="meta">${escapeHtml(spot.category)} · ${spot.area === "Lincoln" && !spot.locationSummary.includes("Lincoln") ? "Lincoln · " : ""}${escapeHtml(spot.locationSummary)}</p>
       ${spot.topPick ? `<p class="pick-note">${escapeHtml(spot.topPick)}</p>` : ""}
       ${noteHtml(spot)}
       <div class="card-actions">
@@ -306,7 +305,7 @@ function onChipClick(event) {
 }
 
 async function init() {
-  const response = await fetch("spots.json");
+  const response = await fetch("spots.json?v=5");
   if (!response.ok) throw new Error("Could not load spots.json");
   state.data = await response.json();
 

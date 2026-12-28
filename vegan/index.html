@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Find vegan, plant-based, and vegan-friendly restaurants around Omaha. Filter by diet, meal, and neighborhood.">
+  <meta name="description" content="Find vegan, plant-based, and vegan-friendly restaurants around Omaha and Lincoln. Filter by diet, meal, and area.">
   <meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#1a1712" media="(prefers-color-scheme: dark)">
-  <title>Vegan spots around Omaha</title>
+  <title>Vegan spots around Omaha and Lincoln</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Newsreader:opsz,wght@6..72,500;6..72,650&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
   <a class="skip" href="#results">Skip to spots</a>
@@ -19,8 +19,8 @@
   <header class="mast">
     <div class="mast-inner">
       <a class="home-link" href="/">Erik Dodge</a>
-      <p class="kicker">Omaha, Nebraska</p>
-      <h1>Vegan spots around Omaha</h1>
+      <p class="kicker">Omaha &amp; Lincoln, Nebraska</p>
+      <h1>Vegan spots around Omaha and Lincoln</h1>
       <p class="lede">A working list of places with real vegan meals, from all-vegan kitchens to menus that mark the dishes. Confirm with the restaurant before you go. Menus change.</p>
       <p class="verified" id="verified">Loading the latest list…</p>
     </div>
@@ -32,7 +32,7 @@
       <ul class="legend-list">
         <li>
           <span class="badge vegan">100% vegan</span>
-          <span>The whole menu is vegan. Rare in Omaha, so these are called out first.</span>
+          <span>The whole menu is vegan. These are rare, so keep an eye out for them.</span>
         </li>
         <li>
           <span class="badge plant">Plant-based</span>
@@ -160,7 +160,7 @@
   </dialog>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-  <script src="app.js?v=4"></script>
-  <script src="recommend.js?v=4"></script>
+  <script src="app.js?v=5"></script>
+  <script src="recommend.js?v=5"></script>
 </body>
 </html>
