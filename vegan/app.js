@@ -46,11 +46,23 @@ function excerpt(text, max = 150) {
   return `${cut.slice(0, lastSpace > 80 ? lastSpace : max).trim()}…`;
 }
 
-function mapsUrl(spot, location) {
-  const query = location
+// Omitting origin makes Google Maps start from the user's current location.
+function directionsUrl(spot, location) {
+  const destination = location
     ? `${spot.name} ${location.address}, ${location.city || "Omaha"}, NE`
     : `${spot.name} Omaha NE`;
-  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
+  return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(destination)}`;
+}
+
+function directionsLinks(spot) {
+  const locations = spot.locations || [];
+  if (locations.length <= 1) {
+    return `<a href="${escapeHtml(directionsUrl(spot, locations[0]))}" rel="noopener noreferrer">Directions</a>`;
+  }
+  const links = locations
+    .map((location) => `<a href="${escapeHtml(directionsUrl(spot, location))}" rel="noopener noreferrer">${escapeHtml(location.label || location.address)}</a>`)
+    .join("");
+  return `<span class="directions-group"><span>Directions to</span>${links}</span>`;
 }
 
 function matchesQuery(spot, query) {
@@ -153,7 +165,6 @@ function renderSources() {
 }
 
 function cardHtml(spot) {
-  const maps = mapsUrl(spot, spot.locations && spot.locations[0]);
   return `
     <article class="card${state.activeId === spot.id ? " is-active" : ""}" id="spot-${escapeHtml(spot.id)}" data-id="${escapeHtml(spot.id)}">
       <div class="card-top">
@@ -169,7 +180,7 @@ function cardHtml(spot) {
       </details>
       <div class="card-actions">
         <a href="${escapeHtml(spot.url)}" rel="noopener noreferrer">Website</a>
-        <a href="${escapeHtml(maps)}" rel="noopener noreferrer">Maps</a>
+        ${directionsLinks(spot)}
       </div>
     </article>
   `;
@@ -232,7 +243,7 @@ function renderMap(spots) {
       if (typeof location.lat !== "number" || typeof location.lng !== "number") return;
       const marker = L.marker([location.lat, location.lng], { icon: pinIcon(spot.diet) });
       marker.bindPopup(
-        `<strong>${escapeHtml(spot.name)}</strong><br>${location.label ? `${escapeHtml(location.label)} · ` : ""}${escapeHtml(location.address)}`
+        `<strong>${escapeHtml(spot.name)}</strong><br>${location.label ? `${escapeHtml(location.label)} · ` : ""}${escapeHtml(location.address)}<br><a href="${escapeHtml(directionsUrl(spot, location))}" rel="noopener noreferrer">Directions</a>`
       );
       marker.on("click", () => focusSpot(spot.id, false));
       marker.addTo(markerLayer);

@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Newsreader:opsz,wght@6..72,500;6..72,650&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
   <a class="skip" href="#results">Skip to spots</a>
@@ -106,15 +106,22 @@
       <div class="recommend-head">
         <div>
           <p class="kicker">You found the back door</p>
-          <h2 id="recommend-heading">Send a recommendation</h2>
+          <h2 id="recommend-heading" tabindex="-1" autofocus>Send a recommendation</h2>
+          <p class="recommend-intro">Help keep this guide accurate and growing.</p>
         </div>
         <button type="button" class="recommend-close" id="recommend-close" aria-label="Close">×</button>
       </div>
 
       <fieldset class="recommend-kind">
         <legend>What kind of update is this?</legend>
-        <label><input type="radio" name="kind" value="fix" checked> Fix an existing place</label>
-        <label><input type="radio" name="kind" value="new"> Add a new place</label>
+        <label>
+          <input type="radio" name="kind" value="fix" checked>
+          <span><strong>Fix a place</strong><small>Correct a listing</small></span>
+        </label>
+        <label>
+          <input type="radio" name="kind" value="new">
+          <span><strong>Add a place</strong><small>Suggest somewhere new</small></span>
+        </label>
       </fieldset>
 
       <label class="recommend-field" id="recommend-existing-field">
@@ -124,22 +131,22 @@
 
       <label class="recommend-field" id="recommend-new-field" hidden>
         <span>Place name</span>
-        <input id="recommend-new" type="text" maxlength="120" autocomplete="off" disabled>
+        <input id="recommend-new" type="text" maxlength="120" autocomplete="off" placeholder="Restaurant name" disabled>
       </label>
 
       <label class="recommend-field" id="recommend-where-field" hidden>
         <span>Address or website <em>(optional)</em></span>
-        <input id="recommend-where" type="text" maxlength="200" autocomplete="off">
+        <input id="recommend-where" type="text" maxlength="200" autocomplete="off" placeholder="Street address or menu link">
       </label>
 
       <label class="recommend-field">
         <span id="recommend-details-label">What should change?</span>
-        <textarea id="recommend-details" rows="4" maxlength="1500" required></textarea>
+        <textarea id="recommend-details" rows="4" maxlength="1500" placeholder="Hours, menu changes, a closure…" required></textarea>
       </label>
 
       <label class="recommend-field">
         <span>Your name <em>(optional)</em></span>
-        <input id="recommend-name" type="text" maxlength="80" autocomplete="name">
+        <input id="recommend-name" type="text" maxlength="80" autocomplete="name" placeholder="So I know who to thank">
       </label>
 
       <p class="recommend-hint">This opens your email app with the recommendation filled in. Press send there to finish.</p>
@@ -153,7 +160,7 @@
   </dialog>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-  <script src="app.js"></script>
-  <script src="recommend.js"></script>
+  <script src="app.js?v=3"></script>
+  <script src="recommend.js?v=3"></script>
 </body>
 </html>

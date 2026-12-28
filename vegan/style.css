@@ -450,6 +450,16 @@ main {
   margin-top: 0.75rem;
 }
 
+.directions-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 0.8rem;
+}
+
+.directions-group > span {
+  color: var(--ink-soft);
+}
+
 .card-actions a {
   color: var(--ink);
   font-weight: 700;
@@ -523,24 +533,47 @@ footer a {
 }
 
 .recommend {
-  width: min(34rem, calc(100% - 1.5rem));
+  --field-line: rgba(28, 24, 18, 0.22);
+  color-scheme: light;
+  width: min(36rem, calc(100% - 1.5rem));
   max-height: calc(100dvh - 1.5rem);
   padding: 0;
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--card);
   color: var(--ink);
-  box-shadow: var(--shadow);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.35);
+}
+
+@media (prefers-color-scheme: dark) {
+  .recommend {
+    --field-line: rgba(243, 234, 219, 0.22);
+    color-scheme: dark;
+  }
+}
+
+.recommend[open] {
+  animation: recommend-in 0.22s ease-out;
+}
+
+@keyframes recommend-in {
+  from { opacity: 0; transform: translateY(10px) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .recommend[open] { animation: none; }
 }
 
 .recommend::backdrop {
-  background: rgba(20, 16, 10, 0.55);
+  background: rgba(20, 16, 10, 0.6);
+  backdrop-filter: blur(3px);
 }
 
 .recommend-form {
   display: grid;
-  gap: 1rem;
-  padding: 1.3rem;
+  gap: 1.05rem;
+  padding: 0 1.5rem 1.5rem;
 }
 
 .recommend-head {
@@ -548,11 +581,20 @@ footer a {
   justify-content: space-between;
   align-items: start;
   gap: 1rem;
+  margin: 0 -1.5rem;
+  padding: 1.4rem 1.5rem 1.2rem;
+  border-bottom: 1px solid var(--line);
+  background: linear-gradient(135deg, var(--leaf-soft), transparent 70%);
 }
 
 .recommend-head h2 {
   margin: 0;
-  font-size: 1.8rem;
+  font-size: 1.9rem;
+}
+
+.recommend-intro {
+  margin: 0.35rem 0 0;
+  color: var(--ink-soft);
 }
 
 .recommend-close {
@@ -569,9 +611,9 @@ footer a {
 }
 
 .recommend-kind {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
   margin: 0;
   padding: 0;
   border: 0;
@@ -596,24 +638,46 @@ footer a {
 }
 
 .recommend-kind label {
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  gap: 0.45rem;
-  min-height: 44px;
-  padding: 0.35rem 0.85rem;
-  border: 1px solid var(--line);
-  border-radius: 999px;
+  gap: 0.6rem;
+  min-height: 60px;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--field-line);
+  border-radius: 0.8rem;
   background: var(--paper);
   cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.recommend-kind label:hover {
+  border-color: var(--leaf);
 }
 
 .recommend-kind label:has(input:checked) {
   border-color: var(--leaf);
   background: var(--leaf-soft);
+  box-shadow: inset 0 0 0 1px var(--leaf);
 }
 
 .recommend-kind input {
+  flex: none;
+  width: 1.05rem;
+  height: 1.05rem;
+  margin: 0;
   accent-color: var(--leaf);
+}
+
+.recommend-kind strong,
+.recommend-kind small {
+  display: block;
+  line-height: 1.25;
+}
+
+.recommend-kind small {
+  margin-top: 0.15rem;
+  color: var(--ink-soft);
+  font-size: 0.82rem;
 }
 
 .recommend-field {
@@ -631,11 +695,35 @@ footer a {
   width: 100%;
   min-height: 46px;
   padding: 0.6rem 0.8rem;
-  border: 1px solid var(--line);
+  border: 1px solid var(--field-line);
   border-radius: 0.8rem;
   background: var(--paper);
   color: var(--ink);
   font: inherit;
+  transition: border-color 0.15s ease;
+}
+
+.recommend-field select {
+  appearance: none;
+  padding-right: 2.4rem;
+  background-image:
+    linear-gradient(45deg, transparent 50%, var(--ink-soft) 50%),
+    linear-gradient(135deg, var(--ink-soft) 50%, transparent 50%);
+  background-position: calc(100% - 1.25rem) 50%, calc(100% - 0.95rem) 50%;
+  background-size: 0.3rem 0.3rem;
+  background-repeat: no-repeat;
+}
+
+.recommend-field input::placeholder,
+.recommend-field textarea::placeholder {
+  color: var(--ink-soft);
+  opacity: 0.75;
+}
+
+.recommend-field input:focus,
+.recommend-field select:focus,
+.recommend-field textarea:focus {
+  border-color: var(--leaf);
 }
 
 .recommend-field textarea {
@@ -658,6 +746,11 @@ footer a {
   font: inherit;
   font-weight: 700;
   cursor: pointer;
+  transition: filter 0.15s ease;
+}
+
+.recommend-submit:hover {
+  filter: brightness(1.1);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -682,6 +775,10 @@ footer a {
 .recommend :focus-visible {
   outline: 2px solid var(--leaf);
   outline-offset: 2px;
+}
+
+.recommend h2:focus {
+  outline: none;
 }
 
 @media (max-width: 900px) {
@@ -726,5 +823,28 @@ footer a {
 
   .pick-row {
     grid-template-columns: 1fr;
+  }
+
+  .recommend-form {
+    padding: 0 1.1rem 1.2rem;
+  }
+
+  .recommend-head {
+    margin: 0 -1.1rem;
+    padding: 1.1rem;
+  }
+
+  .recommend-head h2 {
+    font-size: 1.6rem;
+  }
+
+  .recommend-kind label {
+    align-items: start;
+    gap: 0.45rem;
+    padding: 0.6rem;
+  }
+
+  .recommend-kind input {
+    margin-top: 0.1rem;
   }
 }

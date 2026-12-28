@@ -1,6 +1,6 @@
 (() => {
   const SECRET = "haleigh";
-  const RECIPIENT = "erik@erikdodge.com";
+  const RECIPIENT = "dodgees2+website@gmail.com";
 
   const dialog = document.getElementById("recommend");
   const form = document.getElementById("recommend-form");
@@ -37,6 +37,9 @@
     newName.disabled = isFix;
     newName.required = !isFix;
     detailsLabel.textContent = isFix ? "What should change?" : "What's good there for vegans?";
+    details.placeholder = isFix
+      ? "Hours, menu changes, a closure…"
+      : "Dishes to try and anything to watch out for";
     fallback.hidden = true;
   }
 
@@ -100,7 +103,8 @@
     if (submitter.value.trim()) lines.push("", `From: ${submitter.value.trim()}`);
     const body = lines.join("\r\n");
 
-    const href = `mailto:${RECIPIENT}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    const recipient = RECIPIENT.replaceAll("+", "%2B");
+    const href = `mailto:${recipient}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     lastMessage = `${subject}\n\n${body}`;
     fallbackLink.href = href;
     copyButton.textContent = "Copy message";
