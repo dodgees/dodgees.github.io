@@ -305,7 +305,7 @@ function onChipClick(event) {
 }
 
 async function init() {
-  const response = await fetch("spots.json?v=6");
+  const response = await fetch("spots.json?v=7");
   if (!response.ok) throw new Error("Could not load spots.json");
   state.data = await response.json();
 

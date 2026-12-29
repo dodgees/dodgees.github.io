@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Vegan community recipes. Browse approved recipes, or submit one for an administrator to review.">
+  <meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1a1712" media="(prefers-color-scheme: dark)">
+  <title>Vegan Community Recipes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Newsreader:opsz,wght@6..72,500;6..72,650&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+  <a class="skip" href="#recipes">Skip to recipes</a>
+
+  <header class="mast">
+    <div class="mast-inner">
+      <a class="home-link" href="/">Erik Dodge</a>
+      <p class="kicker">Omaha &amp; Lincoln, Nebraska</p>
+      <h1>Vegan Community Recipes</h1>
+      <p class="lede">A public collection of vegan recipes. Anyone can submit one. It appears here after an administrator reviews it. A name is optional.</p>
+      <p class="related">
+        <a href="/vegan/">Vegan spots around Omaha and Lincoln</a>
+        <a href="/calendar/">Vegan Community Calendar</a>
+      </p>
+      <p class="actions">
+        <a class="submit-link" id="submit-link" href="#">Submit a recipe</a>
+      </p>
+    </div>
+  </header>
+
+  <main>
+    <section class="notes" aria-labelledby="notes-heading">
+      <h2 id="notes-heading">How submissions work</h2>
+      <ol>
+        <li>Send the recipe with the form. Your email stays private. A name is optional and appears only if you enter one.</li>
+        <li>An administrator checks the recipe and approves it.</li>
+        <li>Approved recipes show on this page.</li>
+      </ol>
+    </section>
+
+    <section class="recipes-panel" id="recipes" aria-labelledby="recipes-heading">
+      <div class="recipes-head">
+        <h2 id="recipes-heading">Recipes</h2>
+        <p id="recipe-status" class="recipe-status" aria-live="polite">Loading recipes…</p>
+      </div>
+
+      <label class="search">
+        <span>Search</span>
+        <input id="search" type="search" placeholder="Title, ingredient, or name" autocomplete="off">
+      </label>
+
+      <div class="recipe-layout">
+        <div class="recipe-list" id="recipe-list" role="list"></div>
+        <article class="recipe-detail" id="recipe-detail" hidden>
+          <p class="recipe-credit" id="recipe-credit" hidden></p>
+          <h3 id="recipe-title"></h3>
+          <h4>Ingredients</h4>
+          <ul id="recipe-ingredients"></ul>
+          <h4>Steps</h4>
+          <ol id="recipe-steps"></ol>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Recipes are shared by the community. Check ingredients for your own allergies and needs.</p>
+  </footer>
+
+  <script src="config.js?v=2"></script>
+  <script src="app.js?v=1"></script>
+</body>
+</html>
