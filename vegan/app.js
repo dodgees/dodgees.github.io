@@ -297,6 +297,30 @@ function applyFilters() {
   renderResults();
 }
 
+function readFiltersFromUrl() {
+  const params = new URLSearchParams(window.location.search);
+  const query = (params.get("q") || "").trim();
+  const diet = params.get("diet");
+  const category = params.get("category");
+  const area = params.get("area");
+  const { metadata } = state.data;
+
+  els.search.value = query;
+  state.query = query.toLowerCase();
+
+  if (diet && (diet === "all" || DIET_ORDER.includes(diet))) {
+    state.diet = diet;
+  }
+  if (category && (category === "all" || metadata.categories.includes(category))) {
+    state.category = category;
+  }
+  if (area && (area === "all" || metadata.areas.includes(area))) {
+    state.area = area;
+  }
+
+  return Boolean(query || (diet && diet !== "all") || (category && category !== "all") || (area && area !== "all"));
+}
+
 function onChipClick(event) {
   const button = event.target.closest(".chip");
   if (!button) return;
@@ -305,14 +329,18 @@ function onChipClick(event) {
 }
 
 async function init() {
-  const response = await fetch("spots.json?v=7");
+  const response = await fetch("spots.json?v=8");
   if (!response.ok) throw new Error("Could not load spots.json");
   state.data = await response.json();
 
+  const openedWithFilters = readFiltersFromUrl();
   renderSources();
   renderPicks();
   renderClosed();
   applyFilters();
+  if (openedWithFilters) {
+    document.querySelector(".controls")?.scrollIntoView({ block: "start" });
+  }
 
   els.search.addEventListener("input", () => {
     state.query = els.search.value.trim().toLowerCase();

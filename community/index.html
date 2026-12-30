@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Vegan Omaha and Lincoln: restaurants, community recipes, and upcoming events.">
+  <meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1a1712" media="(prefers-color-scheme: dark)">
+  <title>Vegan Omaha &amp; Lincoln</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Newsreader:opsz,wght@6..72,500;6..72,650&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+  <a class="skip" href="#eat">Skip to restaurant search</a>
+
+  <header class="mast">
+    <div class="mast-inner">
+      <a class="home-link" href="/">Erik Dodge</a>
+      <p class="kicker">Omaha &amp; Lincoln, Nebraska</p>
+      <h1>Vegan community</h1>
+      <p class="lede">Find places to eat, community recipes, and upcoming events.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="eat" id="eat" aria-labelledby="eat-heading">
+      <div class="eat-head">
+        <p class="door-kicker">Eat</p>
+        <h2 id="eat-heading">Restaurants</h2>
+        <p>Find vegan, plant-based, and vegan-friendly places around Omaha and Lincoln. Search or pick a filter to open the restaurant list.</p>
+      </div>
+
+      <form class="controls" id="eat-search" action="/vegan/" method="get" role="search">
+        <div class="search-row">
+          <label class="search">
+            <span>Search</span>
+            <input id="search" name="q" type="search" placeholder="Name, dish, neighborhood…" autocomplete="off">
+          </label>
+          <button type="submit" class="search-submit">Search</button>
+        </div>
+
+        <div class="filter-group">
+          <p class="filter-label" id="diet-label">Diet</p>
+          <div class="chips" role="group" aria-labelledby="diet-label" id="diet-chips"></div>
+        </div>
+        <div class="filter-group">
+          <p class="filter-label" id="category-label">Meal</p>
+          <div class="chips" role="group" aria-labelledby="category-label" id="category-chips"></div>
+        </div>
+        <div class="filter-group">
+          <p class="filter-label" id="area-label">Area</p>
+          <div class="chips" role="group" aria-labelledby="area-label" id="area-chips"></div>
+        </div>
+        <p class="filter-status" id="filter-status">Loading filters…</p>
+      </form>
+
+      <p class="eat-more"><a href="/vegan/">Open the full restaurant list</a></p>
+    </section>
+
+    <section class="cook" id="cook" aria-labelledby="cook-heading">
+      <div class="cook-head">
+        <p class="door-kicker">Cook</p>
+        <h2 id="cook-heading">Recipes</h2>
+        <p>Browse vegan recipes shared by the community. Search to open the recipe list.</p>
+      </div>
+
+      <form class="controls" id="recipe-search" action="/recipes/" method="get" role="search">
+        <div class="search-row">
+          <label class="search">
+            <span>Search</span>
+            <input id="recipe-query" name="q" type="search" placeholder="Title, ingredient, or name" autocomplete="off">
+          </label>
+          <button type="submit" class="search-submit">Search</button>
+        </div>
+      </form>
+
+      <p class="cook-more"><a href="/recipes/">Open the full recipe list</a></p>
+    </section>
+
+    <section class="gather" id="gather" aria-labelledby="gather-heading">
+      <div class="gather-head">
+        <p class="door-kicker">Gather</p>
+        <h2 id="gather-heading">Calendar</h2>
+        <p>See upcoming vegan events in Omaha and Lincoln, or submit one for review.</p>
+      </div>
+
+      <article class="door calendar-card">
+        <div class="calendar-preview">
+          <iframe
+            src="https://calendar.google.com/calendar/embed?height=360&amp;wkst=1&amp;bgcolor=%23fffaf1&amp;ctz=America%2FChicago&amp;showTitle=0&amp;showNav=1&amp;showDate=1&amp;showPrint=0&amp;showTabs=0&amp;showCalendars=0&amp;showTz=0&amp;mode=MONTH&amp;src=5394e9fa8fa537b809f2e35cd2523ac2720e15ee07a8b58ef44bc658bee4fcb3%40group.calendar.google.com"
+            title="Upcoming vegan community events"
+            loading="lazy"></iframe>
+        </div>
+        <a class="door-go" href="/calendar/">Open the calendar</a>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>A local guide for vegan food and community in Omaha and Lincoln.</p>
+  </footer>
+
+  <script src="app.js?v=3"></script>
+</body>
+</html>

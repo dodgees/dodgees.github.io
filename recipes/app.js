@@ -199,6 +199,13 @@ function render() {
   renderDetail();
 }
 
+function readQueryFromUrl() {
+  const query = (new URLSearchParams(window.location.search).get("q") || "").trim();
+  els.search.value = query;
+  state.query = query;
+  return Boolean(query);
+}
+
 async function loadRecipes() {
   const config = window.RECIPE_CONFIG || {};
   if (config.submitUrl) {
@@ -224,9 +231,15 @@ async function loadRecipes() {
   }
 }
 
+const openedWithQuery = readQueryFromUrl();
+
 els.search.addEventListener("input", () => {
   state.query = els.search.value;
   render();
 });
 
-loadRecipes();
+loadRecipes().then(() => {
+  if (openedWithQuery) {
+    document.getElementById("recipes")?.scrollIntoView({ block: "start" });
+  }
+});
